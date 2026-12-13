@@ -271,48 +271,13 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "IMU and receiver pins reserved for the next sheets."
-		(exclude_from_sim no)
-		(at 138.43 141 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7159b117-bcfe-4ac7-a531-dbb84f33519b")
-	)
-	(no_connect
-		(at 129.54 132.08)
-		(uuid "09fbb5cd-95a5-4bb1-9e04-828993b777a1")
-	)
-	(no_connect
-		(at 129.54 128.27)
-		(uuid "197e2c2c-8b07-41b1-a594-e42f026fd8f6")
-	)
-	(no_connect
-		(at 129.54 135.89)
-		(uuid "2fa9bf23-4b52-4eee-8125-ad1ef831b1bb")
-	)
 	(no_connect
 		(at 129.54 116.84)
 		(uuid "4c4239f5-708f-49ec-8dae-aff5ea6ddb3f")
 	)
 	(no_connect
-		(at 129.54 124.46)
-		(uuid "772316b3-3d2e-4524-b429-77370011503d")
-	)
-	(no_connect
-		(at 129.54 143.51)
-		(uuid "8c80b1fc-bc83-4438-b60e-80654265b700")
-	)
-	(no_connect
 		(at 129.54 120.65)
 		(uuid "ec3c48b7-abff-44df-a11f-03c09ccaf4a1")
-	)
-	(no_connect
-		(at 129.54 139.7)
-		(uuid "f9c276c6-354c-40bf-84c3-e3dd73a215cc")
 	)
 	(wire
 		(pts
@@ -1125,7 +1090,8 @@
 				(justify right)
 			)
 		)
-		(instances
+		(pin "SYS_IN" output (at 129.54 113.03 0) (uuid "62d22cb7-51d1-4895-8c70-bb0a1d86bffa") (effects (font (size 1.27 1.27)) (justify right)))
+(instances
 			(project "openFC"
 				(path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d"
 					(page "3")
@@ -1204,4 +1170,13 @@
 			(page "1")
 		)
 	)
+
+(sheet (at 184.15 109.22) (size 45.72 36.83) (stroke (width 0.1524) (type default)) (fill (color 0 0 0 0)) (uuid "b350e505-783c-4aac-8431-96f41cc5b494") (property "Sheetname" "ICM-42688-P" (at 184.15 108.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)))(property "Sheetfile" "imu.kicad_sch" (at 184.15 146.75 0) (effects (font (size 1.27 1.27)) (justify left top)))(pin "SYS_IN" input (at 184.15 113.03 180) (uuid "210ada9f-5881-4e79-b34b-888031caac63") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_MISO" output (at 184.15 124.46 180) (uuid "c145b815-c15d-4bb4-a00c-fd41caecd43a") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_CS" input (at 184.15 128.27 180) (uuid "5fcf93c9-a7e0-4a24-b060-80d9eb72450c") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_SCK" input (at 184.15 132.08 180) (uuid "cd904122-0dee-4a51-9fdf-adadcef74bf4") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_MOSI" input (at 184.15 135.89 180) (uuid "07d6d872-63d5-445f-a5e3-aafa6ed0db79") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_INT1" output (at 184.15 139.7 180) (uuid "c0dad9f8-05bc-4f86-947d-b4a41b53d74d") (effects (font (size 1.27 1.27)) (justify left)))(pin "IMU_CLKIN" input (at 184.15 143.51 180) (uuid "95d54c36-63e6-4638-8843-e118ca216695") (effects (font (size 1.27 1.27)) (justify left)))(instances (project "openFC" (path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d" (page "5")))))
+(wire (pts (xy 129.54 113.03) (xy 184.15 113.03)) (stroke (width 0) (type default)) (uuid "e1e51e62-47ca-4778-bbb3-6d0d2b4f0efa"))
+(wire (pts (xy 129.54 124.46) (xy 184.15 124.46)) (stroke (width 0) (type default)) (uuid "56f5fd81-f099-4470-b507-b7582a1b102e"))
+(wire (pts (xy 129.54 128.27) (xy 184.15 128.27)) (stroke (width 0) (type default)) (uuid "f5b8f403-553e-47b0-a7c2-fd0443a0f3d9"))
+(wire (pts (xy 129.54 132.08) (xy 184.15 132.08)) (stroke (width 0) (type default)) (uuid "7411f984-96ab-4cd2-92dd-382820ee9e31"))
+(wire (pts (xy 129.54 135.89) (xy 184.15 135.89)) (stroke (width 0) (type default)) (uuid "0258cb20-3fc8-4f32-b3a4-25a47d78fecf"))
+(wire (pts (xy 129.54 139.7) (xy 184.15 139.7)) (stroke (width 0) (type default)) (uuid "6fa1b5a7-5de9-42e8-b3b6-88df611415d7"))
+(wire (pts (xy 129.54 143.51) (xy 184.15 143.51)) (stroke (width 0) (type default)) (uuid "b6a6c7a5-d9c9-4499-9ad1-d01c2552bb30"))
 )

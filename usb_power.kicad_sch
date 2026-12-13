@@ -2250,4 +2250,7 @@
 (text "3.3 V logic supply" (at 168.91 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cefc1fc4-68e8-4333-9428-23808176aec6"))
 (text "VBUS detect to GP22" (at 186.69 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "37c48cd7-8879-4051-9b0a-a7c5827a1690"))
 (text "Place each bypass capacitor at its supply pin." (at 30.48 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "20a35e89-b1f6-4a38-97d6-5a7440021fa3"))
+
+(wire (pts (xy 132.08 99.06) (xy 143.51 99.06)) (stroke (width 0) (type default)) (uuid "6f678ae5-4f06-4239-8f94-606ff472801f"))
+(hierarchical_label "SYS_IN" (shape output) (at 143.51 99.06 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ddfdb570-03b7-452b-bc87-6c18cd1b7438"))
 )
