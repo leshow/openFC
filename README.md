@@ -4,7 +4,7 @@ Four-layer flight controller for a 2-3S quad using Rust and Embassy. The schemat
 
 ## Mechanical layout
 
-The starter outline is 29.5 x 29.5 mm with four 2.0 mm holes on 25.5 mm centers, taken from openBLS_ESC. Check the actual stack fasteners, grommets, and USB plug clearance before ordering.
+The starter outline is 29.5 x 29.5 mm with four 3.0 mm non-plated holes for M2 grommets on the 25.5 x 25.5 mm openBLS_ESC pattern. Each hole leaves 0.50 mm of board material at the closest edge. Check the actual stack fasteners, grommets, and USB plug clearance before ordering.
 
 Place the IMU near the center and mark its orientation relative to the airframe. Keep it away from mounting stress, the buck inductor, and the switch node. Group the MCU with its flash, crystal, core supply, and decoupling. Put USB and SWD where they remain accessible with the ESC underneath. Reserve layer 2 for a continuous ground plane. Keep the fast signals on the adjacent top layer where practical.
 
@@ -14,7 +14,9 @@ The onboard LMR51430 stage uses the 100 kOhm and 13.7 kOhm feedback divider for 
 
 The TPS2116 selects the BEC or USB input. Its output feeds two regulators. U3 powers the digital 3.3 V rail. U4 (MIC5319-3.3YD5-TR) powers the ICM-42688-P VDD, VDDIO and chip-select pull-up on a dedicated 3.3 V rail. Both the MCU and gyro receive power when only USB is connected. Place C53 at gyro pin 5 and C54/C55 at pin 8. [MIC5319 datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf).
 
-Connect motor signals M1 through M4 to RC1 through RC4 on the ESC. UART1 is reserved for a receiver, with TX on GP4 and RX on GP5. Receiver pads are pending. For v1, the analog camera connects directly to the external VTX. Confirm the video devices' supply ratings before connecting the 5 V rail.
+Connect motor signals M1 through M4 to RC1 through RC4 on the ESC. The four receiver pads along the lower edge are marked 5V, GND, TX1 and RX1. Use a 5 V receiver with 3.3 V UART signals. Wire TX1 (GP4) to receiver RX and RX1 (GP5) to receiver TX. The 5V pad uses the BEC output, so USB alone powers the FC and gyro while the receiver needs battery power. For v1, the analog camera connects directly to the external VTX. Confirm the video devices' supply ratings before connecting the 5 V rail.
+
+GP26 (ADC0) measures raw VBAT through R44 (33 kOhm) and R45 (10 kOhm). C56 (100 nF) filters the divider midpoint. Multiply the measured ADC voltage by 4.30 for pack voltage. A fully charged 3S LiPo at 12.60 V gives 2.93 V at GP26. For an unscaled 12-bit reading, use `pack_volts = raw / 4095.0 * adc_reference_volts * 4.30`, with a nominal 3.3 V reference. Compare the reading with a meter during bring-up.
 
 ## Betaflight
 
