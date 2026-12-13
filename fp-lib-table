@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "openFC")(type "KiCad")(uri "${KIPRJMOD}/openFC.pretty")(options "")(descr "openFC board features"))
+)

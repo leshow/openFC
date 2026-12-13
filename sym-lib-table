@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "RP2350_Reference")(type "KiCad")(uri "${KIPRJMOD}/RP2350_Reference.kicad_sym")(options "")(descr "Adapted from Raspberry Pi RP2350A Minimal R4-S1")))
