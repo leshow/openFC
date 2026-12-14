@@ -5,7 +5,7 @@
 	(uuid "94683f5c-9cd9-448e-be96-9792537b5cb8")
 	(paper "A3")
 (title_block (title "openFC - RP2350A") (comment 1 "Adapted from Raspberry Pi RP2350A Minimal R4-S1 (MIT)"))
-	(text "JST Debug Connector"
+	(text "SWD debug pads"
 		(exclude_from_sim no)
 		(at 321.31 191.77 0)
 		(effects
@@ -162,22 +162,10 @@
 		(uuid "6a809700-0079-4087-811c-7354edfe6e18")
 	)
 	(junction
-		(at 332.74 207.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d6fc89b-a10a-4db5-9583-7464905ef16c")
-	)
-	(junction
 		(at 308.61 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "790cb674-4b8c-49b3-adee-247f61cb8d94")
-	)
-	(junction
-		(at 332.74 209.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8190c390-608a-4d53-b274-c20199ba9ef0")
 	)
 	(junction
 		(at 83.82 113.03)
@@ -311,7 +299,7 @@
 (no_connect (at 243.84 143.51) (uuid "8ccc88b3-85fd-4cc2-af96-28d88f5376ec"))
 	(wire
 		(pts
-			(xy 332.74 199.39) (xy 332.74 207.01)
+			(xy 332.74 199.39) (xy 332.74 212.09)
 		)
 		(stroke
 			(width 0)
@@ -399,26 +387,6 @@
 			(type default)
 		)
 		(uuid "1082d353-0e30-4349-86a6-d5e33bcbd322")
-	)
-	(wire
-		(pts
-			(xy 332.74 209.55) (xy 335.28 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10bfaa26-3ca6-4a02-ae5c-73b0a866ed0e")
-	)
-	(wire
-		(pts
-			(xy 332.74 207.01) (xy 332.74 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10e19e4b-3923-4c56-8249-e6749c21f18c")
 	)
 	(wire
 		(pts
@@ -580,16 +548,6 @@
 			(type default)
 		)
 		(uuid "32d8a9d0-41b0-4d00-900a-d5b6abb61b91")
-	)
-	(wire
-		(pts
-			(xy 332.74 207.01) (xy 335.28 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34652a30-ac4b-4a89-a81a-929b1eeb1963")
 	)
 	(wire
 		(pts
@@ -2001,16 +1959,6 @@
 			(type default)
 		)
 		(uuid "fdf2f6b4-efda-45ef-9cbb-4643ae1a7696")
-	)
-	(wire
-		(pts
-			(xy 332.74 209.55) (xy 332.74 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffce46a5-c3fe-4907-86b9-cac718ece670")
 	)
 	(label "XIN"
 		(at 204.47 200.66 90)
@@ -5211,7 +5159,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_RP2350_Regulator"
 			(at 246.38 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5607,7 +5555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_RP2350_Regulator"
 			(at 234.95 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5971,19 +5919,19 @@
 		)
 	)
 	(symbol
-		(lib_id "RP2350_Reference:SWD_JST_SH")
-		(at 345.44 203.2 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 340.36 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "884ae3bc-99eb-4fdb-b3f2-64a63d4d0125")
 		(property "Reference" "J24"
-			(at 353.06 201.9299 0)
+			(at 343.9 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5993,8 +5941,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SM03B-SRSS-TB(LF)(SN)"
-			(at 353.06 204.4699 0)
+		(property "Value" "SWD debug pads"
+			(at 343.9 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6004,8 +5952,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "openFC:SM03B-SRSS-TB"
-			(at 345.44 203.2 0)
+		(property "Footprint" "openFC:SWD_1x03_P1.27mm"
+			(at 340.36 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6016,7 +5964,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 203.2 0)
+			(at 340.36 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6026,8 +5974,8 @@
 				)
 			)
 		)
-		(property "Description" "Header, JST-SH, 01x03W, Pitch=1mm, SMD, Right Angle"
-			(at 345.44 203.2 0)
+		(property "Description" "Three plated SWD debug holes, 1.27 mm pitch"
+			(at 340.36 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6046,12 +5994,8 @@
 		(pin "3"
 			(uuid "8fa2ef0b-0b56-4d03-823b-80b35ad5ed67")
 		)
-		(pin "4"
-			(uuid "f06b4a8d-0692-4752-acaf-9ea8373ce3c9")
-		)
-		(pin "5"
-			(uuid "b03ce80e-0fc8-4d06-9b7a-b65a712d4b5b")
-		)
+		
+		
 		(instances
 			(project "openFC"
 				(path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b"
@@ -6060,7 +6004,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "JST" (at 345.44 203.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "SM03B-SRSS-TB(LF)(SN)" (at 345.44 203.2 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C160403" (at 345.44 203.2 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	)
 	(symbol
 		(lib_id "RP2350_Reference:R_1k")
 		(at 134.62 224.79 270)
@@ -10537,14 +10481,18 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "RP2350_Reference:SWD_JST_SH"
+(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -5.715 10.287 0)
+			(at 0 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10553,8 +10501,8 @@
 				)
 			)
 		)
-		(property "Value" "SM03B-SRSS-TB(LF)(SN)"
-			(at -2.159 -10.414 0)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10563,7 +10511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "openFC:SM03B-SRSS-TB"
+		(property "Footprint" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +10533,7 @@
 				)
 			)
 		)
-		(property "Description" "Header, JST-SH, 01x03W, Pitch=1mm, SMD, Right Angle"
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10596,7 +10544,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" ""
+		(property "ki_keywords" "connector"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10607,23 +10555,21 @@
 				)
 			)
 		)
-		(symbol "SWD_JST_SH_0_1"
-			(rectangle
-				(start -1.27 6.35)
-				(end 3.556 -6.35)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(symbol "SWD_JST_SH_1_1"
+		(symbol "Conn_01x03_1_1"
 			(rectangle
-				(start -6.35 8.89)
-				(end 6.35 -8.89)
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -10632,18 +10578,43 @@
 					(type background)
 				)
 			)
-			(text "RIGHT ANGLE"
-				(at 4.953 0 900)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin passive line
-				(at -10.16 6.35 0)
+				(at -5.08 2.54 0)
 				(length 3.81)
-				(name "P1"
+				(name "Pin_1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10659,9 +10630,9 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 3.81 0)
+				(at -5.08 0 0)
 				(length 3.81)
-				(name "P2"
+				(name "Pin_2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10677,9 +10648,9 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 1.27 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
-				(name "P3"
+				(name "Pin_3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10687,42 +10658,6 @@
 					)
 				)
 				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -10.16 -3.81 0)
-				(length 3.81)
-				(name "SH1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -10.16 -6.35 0)
-				(length 3.81)
-				(name "SH2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
