@@ -251,12 +251,7 @@
 		(color 0 0 0 0)
 		(uuid "e3860940-d5b9-4c39-b9ae-17e189ea3d0a")
 	)
-	(junction
-		(at 44.45 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e556f17e-c199-4fd9-acca-9a41e8d2a607")
-	)
+	
 	(junction
 		(at 95.25 219.71)
 		(diameter 0)
@@ -286,16 +281,7 @@
 		)
 		(uuid "009732a9-7532-424a-8f74-a665eb04db0f")
 	)
-	(wire
-		(pts
-			(xy 24.13 119.38) (xy 35.56 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01ba7ce4-9b54-4aee-b701-0a97ca4ae167")
-	)
+	
 (no_connect (at 243.84 143.51) (uuid "8ccc88b3-85fd-4cc2-af96-28d88f5376ec"))
 	(wire
 		(pts
@@ -388,16 +374,7 @@
 		)
 		(uuid "1082d353-0e30-4349-86a6-d5e33bcbd322")
 	)
-	(wire
-		(pts
-			(xy 175.26 138.43) (xy 160.02 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12375c0d-2e05-4889-9df1-87a466918d73")
-	)
+	
 	(wire
 		(pts
 			(xy 264.16 135.89) (xy 243.84 135.89)
@@ -1558,16 +1535,7 @@
 		)
 		(uuid "c1b66f08-822b-49f9-b596-a3a2042efb56")
 	)
-	(wire
-		(pts
-			(xy 40.64 119.38) (xy 44.45 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c24fd0d5-317f-4341-81c4-00fba7145c50")
-	)
+	
 	(wire
 		(pts
 			(xy 210.82 121.92) (xy 210.82 109.22)
@@ -1608,16 +1576,7 @@
 		)
 		(uuid "c85c528b-77fb-44ff-ab5a-529e990fec11")
 	)
-	(wire
-		(pts
-			(xy 44.45 119.38) (xy 44.45 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb206bef-4c9e-4985-88ca-4e06bb9aa1d8")
-	)
+	
 	(wire
 		(pts
 			(xy 273.05 111.76) (xy 273.05 118.11)
@@ -1649,16 +1608,7 @@
 		)
 		(uuid "cdfbb629-99b9-4b74-a9f9-71c38f97ce91")
 	)
-	(wire
-		(pts
-			(xy 40.64 128.27) (xy 44.45 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf046dfc-8886-40fb-95a7-5a76d8f13c59")
-	)
+	
 	(wire
 		(pts
 			(xy 215.9 121.92) (xy 215.9 74.93)
@@ -1692,7 +1642,7 @@
 (no_connect (at 196.85 185.42) (uuid "2c7b948f-98cd-42fd-9508-4f773148b29a"))
 	(wire
 		(pts
-			(xy 44.45 128.27) (xy 58.42 128.27)
+			(xy 40.64 128.27) (xy 58.42 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2000,16 +1950,7 @@
 		)
 		(uuid "19743f36-e9a6-4e99-a337-4623b7a936ee")
 	)
-	(label "GPIO0"
-		(at 24.13 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2ed14a35-4cc9-4d7a-ae90-4ad068a8fa89")
-	)
+	
 	(label "QSPI_SD2"
 		(at 48.26 140.97 0)
 		(effects
@@ -2030,16 +1971,7 @@
 		)
 		(uuid "346bfcc9-6a4b-44e7-826f-b74db4e16e4d")
 	)
-	(label "GPIO0"
-		(at 160.02 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45e602eb-e965-4a3e-98fb-02ef1f150d34")
-	)
+	
 	(label "RUN"
 		(at 247.65 215.9 0)
 		(effects
@@ -6480,87 +6412,7 @@
 			)
 		)
 	(property "Manufacturer" "Yageo" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RC0402JR-070RL" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C60485" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(symbol
-		(lib_id "RP2350_Reference:R_0")
-		(at 38.1 119.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c3bba709-ca2f-44d9-85d3-c0a520436e98")
-		(property "Reference" "R29"
-			(at 34.036 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0"
-			(at 36.068 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 38.1 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, Chip, 0R, M1005, 63mW, +50mR"
-			(at 38.1 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7abe9412-05f7-402c-822f-24d0efba9928")
-		)
-		(pin "2"
-			(uuid "f961cd47-7c99-40f5-a870-d7bac34966be")
-		)
-		(instances
-			(project "openFC"
-				(path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	(property "Manufacturer" "Yageo" (at 38.1 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RC0402JR-070RL" (at 38.1 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C60485" (at 38.1 119.38 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	
 	(symbol
 		(lib_id "RP2350_Reference:Power")
 		(at 214.63 208.28 0)
@@ -12148,4 +12000,6 @@
 		)
 		(uuid "e965cfb8-f86e-4eee-9437-7e36e114ba90")
 	)
+
+(no_connect (at 175.26 138.43) (uuid "9004cfdd-13fb-4ab6-b9ad-6a36cdcb55b1"))
 )

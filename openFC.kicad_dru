@@ -23,4 +23,4 @@
   (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width <= 0.151mm && B.Type == 'Pad' && (B.Reference == 'R29' || B.Reference == 'R30')")
   (constraint clearance (min 0.15mm)))
 
-(rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/IMU_INT1' || A.NetName == '/RP2350A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2350A/QSPI_SS' || A.NetName == '/RP2350A/RX_UART_TX' || A.NetName == '/RP2350A/GPIO0')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
+(rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/IMU_INT1' || A.NetName == '/RP2350A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2350A/QSPI_SS' || A.NetName == '/RP2350A/RX_UART_TX')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
