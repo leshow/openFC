@@ -2,6 +2,8 @@
 
 openFC is a four-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 is routed on both outer layers. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
 
+![KiCad render of openFC Rev 0.1 showing the USB-C port, RP2350A and edge pads](docs/openFC-rev-0.1.png)
+
 ## Mechanical layout
 
 The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on the 25.5 x 25.5 mm [openBLS_ESC](https://github.com/leshow/openBLS_ESC) mounting pattern. The nearest edge is 0.50 mm from each hole. Check the grommets, underside component clearance and USB plug access with the intended stack. The mounting centers match the ESC, but the edge pads have different positions and pitch. Wire them individually.
@@ -96,6 +98,13 @@ The schematic follows the upstream `PICO2_2350A` motor order (M1 through M4 on G
 ```
 
 Use the gyro's internal clock for initial bring-up. GP9 connects through R42 to the optional CLKIN input. Viewed from the top, the gyro +X axis points toward USB-C (forward), +Y toward the motor pads, and +Z out of the top face. Verify roll, pitch and yaw on the bench after configuring firmware alignment.
+
+## 3D models
+
+Open the board in KiCad and press `Alt+3` to see the assembled board. Keep [3dmodels](3dmodels) beside the project. KiCad resolves these two STEP files through `${KIPRJMOD}`.
+
+- U21 uses [Raspberry Pi's RP2350A model](3dmodels/rpi_rp2350a.step) from the [RP2350A Minimal KiCad R4 design](https://pip.raspberrypi.com/categories/1214-rp2350). See the [Raspberry Pi license](LICENSE-Raspberry-Pi.txt).
+- J1 uses the [HRO TYPE-C-31-M-12 model](3dmodels/HRO_TYPE-C-31-M-12.step) from [Nabu Casa's Yellow 3D library](https://github.com/NabuCasa/yellow-3dshapes/blob/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step), originally from [ai03's Type-C library](https://github.com/ai03-2725/Type-C.pretty). The local USB-C footprint stores the rotation and offset for this model.
 
 ## Parts and design sources
 

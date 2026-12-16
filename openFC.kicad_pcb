@@ -1277,7 +1277,7 @@
 			(uuid "b04000a8-d082-4fdd-aa4c-028bafb5d9fc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm.step"
+		(model "${KIPRJMOD}/3dmodels/rpi_rp2350a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7713,15 +7713,15 @@
 			(uuid "8482b21c-218c-4178-8749-2110c279e504")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/3dmodels/HRO_TYPE-C-31-M-12.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -4.47 -3.65 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 0)
 			)
 		)
 	)
