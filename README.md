@@ -35,7 +35,7 @@ The schematic follows the upstream `PICO2_2350A` motor order (M1 through M4 on G
 #define GYRO_1_EXTI_PIN     PA8
 ```
 
-Use the gyro's internal clock for initial bring-up. GP9 connects through R42 to the optional CLKIN input. Set gyro alignment after PCB placement and verify roll, pitch and yaw on the bench.
+Use the gyro's internal clock for initial bring-up. GP9 connects through R42 to the optional CLKIN input. Viewed from the top, the gyro +X axis points toward USB-C (forward), +Y toward the motor pads, and +Z out of the top face. Verify roll, pitch and yaw on the bench after configuring firmware alignment.
 
 ## Parts and design sources
 
