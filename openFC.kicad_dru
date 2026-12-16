@@ -4,10 +4,6 @@
   (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U5' && B.Reference == 'U5'")
   (constraint clearance (min 0.15mm)))
 
-(rule "RP2350A exposed-pad thermal drills"
-  (condition "A.Type == 'Pad' && A.Reference == 'U21' && A.Pad_Number == '61' && A.Pad_Type == 'Through-hole'")
-  (constraint hole_size (min 0.20mm)))
-
 (rule "RP2350 fine signal traces"
   (condition "A.Type == 'Track' && (A.NetName == '/RP2350A/QSPI_SD1' || A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/USB_PRESENT' || A.NetName == '/RP2350A/STATUS_LED_N')")
   (constraint track_width (min 0.15mm)))

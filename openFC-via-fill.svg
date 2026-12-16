@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" viewBox="0 0 1160 780" role="img" aria-labelledby="title desc">
   <title id="title">openFC Rev 0.1 via fill instructions</title>
-  <desc id="desc">Top view. Fill and cap the nine 0.20 mm holes under U21 and all 119 routing vias of 0.30 mm. Leave every other hole and slot open.</desc>
+  <desc id="desc">Top view. Epoxy-fill, planarize and copper-cap all 128 vias with 0.30 mm drills, including nine under U21. Leave every other hole and slot open.</desc>
   <style>
     text {font-family:Arial,Helvetica,sans-serif;fill:#172e43}
     .heading {font-size:27px;font-weight:bold}
@@ -17,7 +17,7 @@
   <g transform="translate(45 113) scale(21) translate(-95.25 -95.25)">
     <rect x="95.25" y="95.25" width="29.5" height="29.5" rx="1.5" fill="#f3f7fa" stroke="#475b6b" stroke-width=".09"/>
     <rect x="101.48" y="110.53" width="3.94" height="3.94" rx=".26" fill="#ffede4" stroke="#c44013" stroke-width=".06" stroke-dasharray=".2 .12"/>
-    <g class="thermal" id="PTH-200um">
+    <g class="thermal" id="PTH-300um-U21">
       <circle cx="102" cy="111.05" r="0.23"/>
       <circle cx="102" cy="112.5" r="0.23"/>
       <circle cx="102" cy="113.95" r="0.23"/>
@@ -197,11 +197,11 @@
   <text x="201" y="496" class="small thermal">U21</text>
   <g transform="translate(710 144)">
     <text class="heading">Epoxy-fill and copper-cap</text>
-    <text y="34" class="note">Planarize both sizes before plating.</text>
+    <text y="34" class="note">Planarize all 128 vias before plating.</text>
     <circle cx="9" cy="84" r="8" class="thermal"/>
-    <text x="31" y="91" class="count">9 x 0.20 mm thermal holes</text>
+    <text x="31" y="91" class="count">9 x 0.30 mm thermal vias</text>
     <text x="31" y="120" class="note">U21 exposed pad 61, 3 x 3 array</text>
-    <text x="31" y="146" class="note">Include these ComponentDrill holes.</text>
+    <text x="31" y="146" class="note">Keep the capped pad surface flat.</text>
     <circle cx="9" cy="195" r="7" class="routing"/>
     <text x="31" y="202" class="count">119 x 0.30 mm routing vias</text>
     <text x="31" y="231" class="note">Include all vias in pads.</text>

@@ -16,12 +16,12 @@ These instructions cover one Rev 0.1 design with assembly on both sides. For bar
 
 ### Files to upload
 
-For this revision, upload [openFC.zip](production/openFC.zip) for fabrication, [bom.csv](production/bom.csv) as the BOM and [positions.csv](production/positions.csv) as the CPL. The toolkit's `designators.csv` also lists unfitted parts and board features. Keep it and `netlist.ipc` for reference.
+Regenerate the production files together after any design change. Before uploading, check that `openFC-PTH.drl` in [openFC.zip](production/openFC.zip) contains **128 holes at 0.30 mm** and no smaller drill. An export with 0.20 mm holes predates the U21 update.
 
-After any design change, regenerate the files together and recheck the following.
+Upload the ZIP for fabrication, [bom.csv](production/bom.csv) as the BOM and [positions.csv](production/positions.csv) as the CPL. The toolkit's `designators.csv` also lists unfitted parts and board features. Keep it and `netlist.ipc` for reference.
 
 - Export fresh Gerbers from KiCad. ZIP the four copper layers, both solder masks, both silkscreens, both paste layers and Edge.Cuts with separate plated and non-plated Excellon drill files. Use a common origin for all files. Upload a single board when JLCPCB is making the panel.
-- Upload the BOM and component placement list (CPL) separately. Include the LCSC part numbers in the BOM. Use millimeters and both sides for the CPL. Exclude DNP parts from **both** exports. The fitted lists should agree on 72 placements per board, 42 top and 30 bottom, with 34 distinct LCSC codes.
+- Upload the BOM and component placement list (CPL) separately. Include the LCSC part numbers in the BOM. Use millimeters and both sides for the CPL. Keep the Fabrication Toolkit's automatic translation enabled. Exclude DNP parts from **both** exports. The fitted lists should agree on 72 placements per board, 42 top and 30 bottom, with 34 distinct LCSC codes.
 - R21 is intentionally unpopulated. Its pads still appear in the paste artwork. R30 is the fitted 0 ohm flash link. J24 and TP1-TP13 are bare board features.
 
 ### Order selections
@@ -31,7 +31,7 @@ After any design change, regenerate the files together and recheck the following
 | Board | FR-4, 4 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
 | Copper and stackup | Standard 4-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
-| Minimum via hole / diameter | Choose a range that includes 0.20 / 0.50 mm at U21 and 0.30 / 0.50 mm routing vias. |
+| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 128 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
 | Castellated Holes | **Yes**, six half-holes on two edges. Leave full edge plating and gold fingers off. |
 | PCB review | Enable **Confirm Production File**. |
@@ -46,7 +46,7 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
 
 ```text
-Per board, epoxy-fill, planarize and copper-cap 119 x 0.30 mm vias and 9 x 0.20 mm thermal holes under U21 (3 x 3, pad 61, ComponentDrill). Please confirm both sizes. Leave all other holes and slots open. Plate six 1.50 mm castellations at TP1-TP6.
+Epoxy-fill, planarize and copper-cap all 128 vias per board (0.30 mm drill), including the 3 x 3 array under U21 pad 61. Leave all other holes and slots open. Plate the six 1.50 mm castellations at TP1-TP6.
 ```
 
 ### Copy into PCB assembly remarks
@@ -57,9 +57,9 @@ Keep panel tabs clear of TP1-TP6 and the J1 USB-C overhang. Omit R21 and its pas
 
 ### Before approving production
 
-1. Confirm the two fill sizes explicitly. KiCad classifies U21's nine thermal holes as component drills, so the via option alone may miss them. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
+1. Confirm the fill map covers all 119 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
-3. Check the top view with USB-C at the top. U1 pin 1 (GND) must be at the upper left beside its triangle. The 180 degree `FT Rotation Offset` on U1 cancels the toolkit's TSOT-23 correction, giving 0 degrees in this CPL. L21's marked end faces left, toward R28. Match the component markings to the board in the placement preview.
+3. Check the top view with USB-C at the top. U1 pin 1 (GND) must be at the upper left beside its triangle. The 180 degree `FT Rotation Offset` on U1 cancels the toolkit's TSOT-23 correction, giving 0 degrees in this CPL. U21 pin 1 is at the upper left by the corner marker. The toolkit adds 90 degrees for the `QFN-` footprint prefix, so U21 should read 90 degrees in the CPL. L21's marked end faces left, toward R28. Match the component markings to the board in the placement preview.
 4. Check stock, substitutions, polarity and rotations against the PCB. Inspect U21, U5, U23, U2-U4, D1, D2, X21 and the angled R42. Verify J1 faces out over the edge. Check the confirmation deadlines in the order.
 
 ## Power and interfaces
@@ -107,6 +107,8 @@ Open the board in KiCad and press `Alt+3` to see the assembled board. Keep [3dmo
 - J1 uses the [HRO TYPE-C-31-M-12 model](3dmodels/HRO_TYPE-C-31-M-12.step) from [Nabu Casa's Yellow 3D library](https://github.com/NabuCasa/yellow-3dshapes/blob/main/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step), originally from [ai03's Type-C library](https://github.com/ai03-2725/Type-C.pretty). The local USB-C footprint stores the rotation and offset for this model.
 
 ## Parts and design sources
+
+U21 uses a [local RP2350A footprint](openFC.pretty/QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_BoardVias.kicad_mod) derived from KiCad's `QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_ThermalVias`. The land pattern, mask and paste apertures are unchanged. Nine 0.30 mm GND vias on the PCB connect the two faces of pad 61 in place of the footprint's drilled pads. Move the **U21 and thermal vias** group together. The footprint alone does not include the vias.
 
 The three `_NoSilk` footprints in `openFC.pretty` are copies of KiCad's 0402 capacitor, 0402 resistor and 1.5 mm square test pad with the decorative outlines removed. Their pad geometry is unchanged. The originals are from the [KiCad libraries](https://www.kicad.org/libraries/license/) under CC BY-SA 4.0 with the KiCad exception. After a footprint refresh, check the exported legend for 1.0 mm text height, 0.15 mm minimum strokes and 0.15 mm clearance to exposed pads.
 
