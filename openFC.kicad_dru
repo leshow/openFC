@@ -1,0 +1,26 @@
+(version 1)
+
+(rule "ICM-42688-P package pad spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U5' && B.Reference == 'U5'")
+  (constraint clearance (min 0.15mm)))
+
+(rule "RP2350A exposed-pad thermal drills"
+  (condition "A.Type == 'Pad' && A.Reference == 'U21' && A.Pad_Number == '61' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_size (min 0.20mm)))
+
+(rule "RP2350 fine signal traces"
+  (condition "A.Type == 'Track' && (A.NetName == '/RP2350A/QSPI_SD1' || A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/USB_PRESENT' || A.NetName == '/RP2350A/STATUS_LED_N')")
+  (constraint track_width (min 0.15mm)))
+
+(rule "RP2350 fine signal trace spacing"
+  (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/QSPI_SD1' || A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/USB_PRESENT' || A.NetName == '/RP2350A/STATUS_LED_N')")
+  (constraint clearance (min 0.15mm)))
+
+(rule "3V3 necks at the flash resistors"
+  (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width <= 0.151mm")
+  (constraint track_width (min 0.15mm)))
+(rule "0402 flash resistor pad to 3V3 neck"
+  (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width <= 0.151mm && B.Type == 'Pad' && (B.Reference == 'R29' || B.Reference == 'R30')")
+  (constraint clearance (min 0.15mm)))
+
+(rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/IMU_INT1' || A.NetName == '/RP2350A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2350A/QSPI_SS' || A.NetName == '/RP2350A/RX_UART_TX' || A.NetName == '/RP2350A/GPIO0')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
