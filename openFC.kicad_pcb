@@ -31884,4 +31884,6 @@
 (gr_text "BOOT" (at 116.6 115.5 0) (layer "F.SilkS") (uuid "50919d44-3de8-438e-9a6c-fa3810ad7a72") (effects (font (size 0.8 0.8) (thickness 0.15))))
 
 (gr_text "RST" (at 111.0 114.4 0) (layer "F.SilkS") (uuid "c89fdfc8-83e0-4a33-b0b5-911d9df02a1f") (effects (font (size 0.8 0.8) (thickness 0.15))))
+
+(gr_text "openFC" (at 122.2 118.7 0) (layer "F.SilkS") (uuid "8b2de63b-7c29-45a2-a4b5-3935b2f934ce") (effects (font (size 0.82 0.82) (thickness 0.15))))
 )
