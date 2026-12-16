@@ -24,3 +24,32 @@
   (constraint clearance (min 0.15mm)))
 
 (rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/IMU_INT1' || A.NetName == '/RP2350A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2350A/QSPI_SS' || A.NetName == '/RP2350A/RX_UART_TX')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
+
+(rule "R4 regulator copper"
+  (condition "A.Type == 'Zone' && (A.Name == 'VREG LX' || A.Name == 'VREG output' || A.Name == 'VREG VIN')")
+  (constraint clearance (min 0.15mm)))
+(rule "R4 regulator fanout"
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '+1V1' || A.NetName == '/RP2350A/VREG_AVDD')")
+  (constraint track_width (min 0.15mm))
+  (constraint clearance (min 0.15mm)))
+(rule "R4 inductor pad spacing"
+  (condition "A.Type == 'Pad' && A.Reference == 'L21' && B.Type == 'Via' && B.NetName == 'GND'")
+  (constraint clearance (min 0.15mm)))
+(rule "USB MCU escape"
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == 'Net-(U21-USB_DM)' || A.NetName == 'Net-(U21-USB_DP)')")
+  (constraint track_width (min 0.15mm))
+  (constraint clearance (min 0.15mm)))
+(rule "USB CC2 breakout"
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && A.NetName == '/RP2350A/USB-C and logic power/CC2'")
+  (constraint track_width (min 0.15mm))
+  (constraint clearance (min 0.15mm)))
+(rule "MCU to IMU escape"
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '/RP2350A/IMU_MOSI' || A.NetName == '/RP2350A/IMU_SCK' || A.NetName == '/RP2350A/IMU_MISO' || A.NetName == '/ICM-42688-P/IMU_CS' || A.NetName == '/RP2350A/RUN' || A.NetName == '/RP2350A/VBAT_ADC' || A.NetName == '/VTX_CTRL')")
+  (constraint track_width (min 0.15mm))
+  (constraint clearance (min 0.15mm)))
+(rule "C35 power neck"
+ (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width == 0.15mm && B.Type == 'Track' && B.NetName == '/DSHOT2'")
+ (constraint clearance (min 0.15mm)))
+(rule "R4 local ground polygon"
+ (condition "A.Type == 'Zone' && A.Name == 'VREG PGND'")
+ (constraint clearance (min 0.15mm)))
