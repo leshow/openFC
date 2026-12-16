@@ -11391,6 +11391,7 @@
 			(at 0.000001 2.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "da81189b-e07f-4693-910f-0353f290b5b6")
 			(effects
 				(font
@@ -31878,4 +31879,6 @@
 			(checksum "CE7B15ED999545459E1D40D5DBC30075")
 		)
 	)
+
+(gr_text "BOOT" (at 116.6 115.5 0) (layer "F.SilkS") (uuid "50919d44-3de8-438e-9a6c-fa3810ad7a72") (effects (font (size 0.8 0.8) (thickness 0.15))))
 )
