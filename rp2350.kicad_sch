@@ -12005,4 +12005,92 @@
 
 (wire (pts (xy 243.84 143.51) (xy 264.16 143.51)) (stroke (width 0) (type default)) (uuid "f92ffa83-1c85-471a-b454-47ef07727a53"))
 (hierarchical_label "VTX_CTRL" (shape output) (at 264.16 143.51 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c2c4001-6812-4494-ada0-23cbb8edb724"))
+
+	(symbol
+		(lib_id "RP2350_Reference:C_4p7u")
+		(at 241.3 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca5b267a-b441-4ccc-9f3a-90b5f9bab0c3")
+		(property "Reference" "C57"
+			(at 243.332 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 243.332 33.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 241.3 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Capacitor, MLCC, 4.7uF, 20%, M1005, 6.3V, X5R"
+			(at 241.3 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8efc0a7d-c422-40cf-96bc-dc4af7aaeb8b")
+		)
+		(pin "2"
+			(uuid "1aa27680-b73c-41fa-8ae6-14f974ca3ed3")
+		)
+		(instances
+			(project "openFC"
+				(path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	(property "Manufacturer" "Murata" (at 241.3 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R60J475ME47D" (at 241.3 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C82453" (at 241.3 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 237.49 29.21) (xy 241.3 29.21)) (stroke (width 0) (type default)) (uuid "c8b582d1-d4de-48f6-a0d7-4bf1a228f7d7"))
+(wire (pts (xy 241.3 29.21) (xy 241.3 34.29)) (stroke (width 0) (type default)) (uuid "0028868d-1555-4c4c-9b7a-d20129e9ac6c"))
+(wire (pts (xy 241.3 39.37) (xy 241.3 44.45)) (stroke (width 0) (type default)) (uuid "ec708361-8593-4253-8565-2c1e979e95e8"))
+(wire (pts (xy 228.6 44.45) (xy 241.3 44.45)) (stroke (width 0) (type default)) (uuid "2459cb9f-6f98-479a-9da7-8fb62ad5add8"))
+(junction (at 237.49 29.21) (diameter 0) (color 0 0 0 0) (uuid "487f4caa-87ec-4d6f-a80d-c8bc24d1ac4c"))
+(junction (at 228.6 44.45) (diameter 0) (color 0 0 0 0) (uuid "373451d9-3f1e-4174-8337-1e2ea7f44e6d"))
 )
