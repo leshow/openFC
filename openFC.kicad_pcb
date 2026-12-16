@@ -19890,7 +19890,7 @@
 			)
 		)
 	)
-	(gr_text "VIN"
+	(gr_text "BAT"
 		(at 120.5 117.06 0)
 		(layer "F.SilkS")
 		(uuid "55c8786c-45a4-4d88-ab43-86ae23cb39f6")
@@ -19997,7 +19997,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "VIN"
+	(gr_text "BAT"
 		(at 120.5 117.06 0)
 		(layer "B.SilkS")
 		(uuid "64e551e9-f870-431a-ae8f-f54116732284")
