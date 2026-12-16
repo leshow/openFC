@@ -1501,7 +1501,9 @@
 				)
 			)
 		)
-	)
+
+(pin "VTX_CTRL" output (at 88.9 133.35 180) (uuid "8497191d-b648-4b82-b2bc-68ef98c65fbe") (effects (font (size 1.27 1.27)) (justify left)))
+)
 	(sheet
 		(at 161.29 76.2)
 		(size 30.48 26.67)
@@ -1617,4 +1619,10 @@
 (wire (pts (xy 226.06 88.9) (xy 242.57 88.9)) (stroke (width 0) (type default)) (uuid "375de3fa-e3ea-4a97-bfa0-779f0a804da7"))
 (wire (pts (xy 229.87 96.52) (xy 242.57 96.52)) (stroke (width 0) (type default)) (uuid "f8f6d022-9ba3-45b3-ab0c-05455f218bc6"))
 (junction (at 226.06 88.9) (diameter 0) (color 0 0 0 0) (uuid "a823b5e8-421f-4295-9da5-c37f1cd3a200"))
+
+(symbol (lib_id "Connector:TestPoint") (at 242.57 104.14 270) (unit 1) (in_bom no) (in_pos_files no) (on_board yes) (uuid "5b87405b-5a98-47aa-9f97-6d7c0a77c555") (property "Reference" "TP13" (at 242.57 104.14 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Value" "VTX CTRL" (at 251.46 104.14 90) (effects (font (size 1.27 1.27))))(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm" (at 242.57 104.14 0) (hide yes) (effects (font (size 1.27 1.27))))(instances (project "openFC" (path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d" (reference "TP13") (unit 1)))))
+(wire (pts (xy 226.06 104.14) (xy 242.57 104.14)) (stroke (width 0) (type default)) (uuid "c94cf2fc-7ef5-4754-9a23-960a89ca0c5b"))
+(label "VTX_CTRL" (at 226.06 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "387beb0f-2b42-49f8-9fea-a13ef3ca1f9b"))
+(wire (pts (xy 73.66 133.35) (xy 88.9 133.35)) (stroke (width 0) (type default)) (uuid "3e174fef-5773-4f45-a735-fe74659e7989"))
+(label "VTX_CTRL" (at 73.66 133.35 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8692371f-4921-420a-908c-e004ec02d44b"))
 )

@@ -251,7 +251,7 @@
 		(color 0 0 0 0)
 		(uuid "e3860940-d5b9-4c39-b9ae-17e189ea3d0a")
 	)
-	
+
 	(junction
 		(at 95.25 219.71)
 		(diameter 0)
@@ -281,8 +281,8 @@
 		)
 		(uuid "009732a9-7532-424a-8f74-a665eb04db0f")
 	)
-	
-(no_connect (at 243.84 143.51) (uuid "8ccc88b3-85fd-4cc2-af96-28d88f5376ec"))
+
+
 	(wire
 		(pts
 			(xy 332.74 199.39) (xy 332.74 212.09)
@@ -374,7 +374,7 @@
 		)
 		(uuid "1082d353-0e30-4349-86a6-d5e33bcbd322")
 	)
-	
+
 	(wire
 		(pts
 			(xy 264.16 135.89) (xy 243.84 135.89)
@@ -1535,7 +1535,7 @@
 		)
 		(uuid "c1b66f08-822b-49f9-b596-a3a2042efb56")
 	)
-	
+
 	(wire
 		(pts
 			(xy 210.82 121.92) (xy 210.82 109.22)
@@ -1576,7 +1576,7 @@
 		)
 		(uuid "c85c528b-77fb-44ff-ab5a-529e990fec11")
 	)
-	
+
 	(wire
 		(pts
 			(xy 273.05 111.76) (xy 273.05 118.11)
@@ -1608,7 +1608,7 @@
 		)
 		(uuid "cdfbb629-99b9-4b74-a9f9-71c38f97ce91")
 	)
-	
+
 	(wire
 		(pts
 			(xy 215.9 121.92) (xy 215.9 74.93)
@@ -1950,7 +1950,7 @@
 		)
 		(uuid "19743f36-e9a6-4e99-a337-4623b7a936ee")
 	)
-	
+
 	(label "QSPI_SD2"
 		(at 48.26 140.97 0)
 		(effects
@@ -1971,7 +1971,7 @@
 		)
 		(uuid "346bfcc9-6a4b-44e7-826f-b74db4e16e4d")
 	)
-	
+
 	(label "RUN"
 		(at 247.65 215.9 0)
 		(effects
@@ -5926,8 +5926,8 @@
 		(pin "3"
 			(uuid "8fa2ef0b-0b56-4d03-823b-80b35ad5ed67")
 		)
-		
-		
+
+
 		(instances
 			(project "openFC"
 				(path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b"
@@ -6412,7 +6412,7 @@
 			)
 		)
 	(property "Manufacturer" "Yageo" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RC0402JR-070RL" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C60485" (at 38.1 128.27 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	
+
 	(symbol
 		(lib_id "RP2350_Reference:Power")
 		(at 214.63 208.28 0)
@@ -12002,4 +12002,7 @@
 	)
 
 (no_connect (at 175.26 138.43) (uuid "9004cfdd-13fb-4ab6-b9ad-6a36cdcb55b1"))
+
+(wire (pts (xy 243.84 143.51) (xy 264.16 143.51)) (stroke (width 0) (type default)) (uuid "f92ffa83-1c85-471a-b454-47ef07727a53"))
+(hierarchical_label "VTX_CTRL" (shape output) (at 264.16 143.51 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c2c4001-6812-4494-ada0-23cbb8edb724"))
 )
