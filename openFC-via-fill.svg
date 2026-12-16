@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" viewBox="0 0 1160 780" role="img" aria-labelledby="title desc">
+  <title id="title">openFC Rev 0.1 via fill instructions</title>
+  <desc id="desc">Top view. Fill and cap the nine 0.20 mm holes under U21 and all 119 routing vias of 0.30 mm. Leave every other hole and slot open.</desc>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#172e43}
+    .heading {font-size:27px;font-weight:bold}
+    .note {font-size:17px}
+    .small {font-size:15px;font-weight:bold;letter-spacing:1px}
+    .count {font-size:21px;font-weight:bold}
+    .routing {fill:#086ba7}
+    .thermal {fill:#c44013}
+    .open {fill:white;stroke:#475b6b;stroke-width:.08}
+  </style>
+  <rect width="1160" height="780" fill="white"/>
+  <text x="44" y="52" class="heading">openFC Rev 0.1  /  Via fill instructions</text>
+  <text x="44" y="84" class="note">Top view with USB-C at the top. All dimensions in mm. For reference only. Hole markers are enlarged.</text>
+  <g transform="translate(45 113) scale(21) translate(-95.25 -95.25)">
+    <rect x="95.25" y="95.25" width="29.5" height="29.5" rx="1.5" fill="#f3f7fa" stroke="#475b6b" stroke-width=".09"/>
+    <rect x="101.48" y="110.53" width="3.94" height="3.94" rx=".26" fill="#ffede4" stroke="#c44013" stroke-width=".06" stroke-dasharray=".2 .12"/>
+    <g class="thermal" id="PTH-200um">
+      <circle cx="102" cy="111.05" r="0.23"/>
+      <circle cx="102" cy="112.5" r="0.23"/>
+      <circle cx="102" cy="113.95" r="0.23"/>
+      <circle cx="103.45" cy="111.05" r="0.23"/>
+      <circle cx="103.45" cy="112.5" r="0.23"/>
+      <circle cx="103.45" cy="113.95" r="0.23"/>
+      <circle cx="104.9" cy="111.05" r="0.23"/>
+      <circle cx="104.9" cy="112.5" r="0.23"/>
+      <circle cx="104.9" cy="113.95" r="0.23"/>
+    </g>
+    <g class="routing" id="PTH-300um">
+      <circle cx="97.995" cy="110.475" r="0.17"/>
+      <circle cx="98.178" cy="115.017" r="0.17"/>
+      <circle cx="98.655" cy="114.184" r="0.17"/>
+      <circle cx="98.828" cy="111.725" r="0.17"/>
+      <circle cx="98.84" cy="108.42" r="0.17"/>
+      <circle cx="98.875" cy="112.65" r="0.17"/>
+      <circle cx="98.925" cy="113.359" r="0.17"/>
+      <circle cx="99.05" cy="106.85" r="0.17"/>
+      <circle cx="99.285" cy="114.5" r="0.17"/>
+      <circle cx="99.5" cy="109.2" r="0.17"/>
+      <circle cx="99.62" cy="118.88" r="0.17"/>
+      <circle cx="100.2" cy="109.1" r="0.17"/>
+      <circle cx="100.373" cy="118.891" r="0.17"/>
+      <circle cx="100.7" cy="108.15" r="0.17"/>
+      <circle cx="100.75" cy="112.1" r="0.17"/>
+      <circle cx="100.979" cy="119.434" r="0.17"/>
+      <circle cx="101.005" cy="105.775" r="0.17"/>
+      <circle cx="101.453" cy="108.198" r="0.17"/>
+      <circle cx="101.94" cy="103.15" r="0.17"/>
+      <circle cx="102" cy="122.7" r="0.17"/>
+      <circle cx="102.043" cy="115.118" r="0.17"/>
+      <circle cx="102.059" cy="103.933" r="0.17"/>
+      <circle cx="102.115" cy="107.415" r="0.17"/>
+      <circle cx="102.25" cy="109.946" r="0.17"/>
+      <circle cx="102.742" cy="115.054" r="0.17"/>
+      <circle cx="103.305" cy="104.095" r="0.17"/>
+      <circle cx="103.443" cy="115.102" r="0.17"/>
+      <circle cx="103.55" cy="109.9" r="0.17"/>
+      <circle cx="103.74" cy="119.06" r="0.17"/>
+      <circle cx="103.775" cy="106.74" r="0.17"/>
+      <circle cx="104.335" cy="106.96" r="0.17"/>
+      <circle cx="105.071" cy="97.704" r="0.17"/>
+      <circle cx="105.55" cy="114.969" r="0.17"/>
+      <circle cx="105.84" cy="123.5" r="0.17"/>
+      <circle cx="105.918" cy="109.902" r="0.17"/>
+      <circle cx="106" cy="99" r="0.17"/>
+      <circle cx="106" cy="104.022" r="0.17"/>
+      <circle cx="106.01" cy="114.335" r="0.17"/>
+      <circle cx="106.025" cy="113.565" r="0.17"/>
+      <circle cx="106.12" cy="121.235" r="0.17"/>
+      <circle cx="106.165" cy="112.87" r="0.17"/>
+      <circle cx="106.55" cy="107" r="0.17"/>
+      <circle cx="106.55" cy="107.6" r="0.17"/>
+      <circle cx="106.8" cy="121.03" r="0.17"/>
+      <circle cx="106.85" cy="115.85" r="0.17"/>
+      <circle cx="107.05" cy="118.575" r="0.17"/>
+      <circle cx="107.3" cy="108.65" r="0.17"/>
+      <circle cx="107.505" cy="96.025" r="0.17"/>
+      <circle cx="107.52" cy="121.04" r="0.17"/>
+      <circle cx="107.55" cy="103.65" r="0.17"/>
+      <circle cx="107.562" cy="117.88" r="0.17"/>
+      <circle cx="107.707" cy="116.416" r="0.17"/>
+      <circle cx="107.836" cy="113.39" r="0.17"/>
+      <circle cx="107.84" cy="100" r="0.17"/>
+      <circle cx="107.925" cy="110.655" r="0.17"/>
+      <circle cx="108.014" cy="111.355" r="0.17"/>
+      <circle cx="108.025" cy="112.6" r="0.17"/>
+      <circle cx="108.46" cy="106.59" r="0.17"/>
+      <circle cx="108.8" cy="114.25" r="0.17"/>
+      <circle cx="109" cy="97" r="0.17"/>
+      <circle cx="109" cy="118" r="0.17"/>
+      <circle cx="109.02" cy="108.395" r="0.17"/>
+      <circle cx="109.15" cy="98.47" r="0.17"/>
+      <circle cx="109.37" cy="111.1" r="0.17"/>
+      <circle cx="109.41" cy="115.35" r="0.17"/>
+      <circle cx="109.96" cy="102.85" r="0.17"/>
+      <circle cx="110.1" cy="114.02" r="0.17"/>
+      <circle cx="110.14" cy="115.85" r="0.17"/>
+      <circle cx="110.17" cy="117.7" r="0.17"/>
+      <circle cx="110.251" cy="109.782" r="0.17"/>
+      <circle cx="110.4" cy="107" r="0.17"/>
+      <circle cx="110.65" cy="104.88" r="0.17"/>
+      <circle cx="110.731" cy="108.768" r="0.17"/>
+      <circle cx="111.109" cy="100.005" r="0.17"/>
+      <circle cx="111.32" cy="102" r="0.17"/>
+      <circle cx="111.65" cy="114.796" r="0.17"/>
+      <circle cx="111.8" cy="113.4" r="0.17"/>
+      <circle cx="111.843" cy="108.369" r="0.17"/>
+      <circle cx="112.178" cy="97.482" r="0.17"/>
+      <circle cx="112.785" cy="113.215" r="0.17"/>
+      <circle cx="112.8" cy="111.48" r="0.17"/>
+      <circle cx="112.911" cy="109.01" r="0.17"/>
+      <circle cx="112.996" cy="97.404" r="0.17"/>
+      <circle cx="113" cy="106.58" r="0.17"/>
+      <circle cx="113" cy="115" r="0.17"/>
+      <circle cx="113.35" cy="103.412" r="0.17"/>
+      <circle cx="113.4" cy="104.52" r="0.17"/>
+      <circle cx="113.675" cy="112.995" r="0.17"/>
+      <circle cx="113.76" cy="101.79" r="0.17"/>
+      <circle cx="113.85" cy="99.234" r="0.17"/>
+      <circle cx="113.986" cy="98.114" r="0.17"/>
+      <circle cx="114.15" cy="121.55" r="0.17"/>
+      <circle cx="114.159" cy="111.313" r="0.17"/>
+      <circle cx="114.18" cy="113.42" r="0.17"/>
+      <circle cx="114.397" cy="109.721" r="0.17"/>
+      <circle cx="114.525" cy="119.775" r="0.17"/>
+      <circle cx="114.65" cy="122.25" r="0.17"/>
+      <circle cx="114.91" cy="98.05" r="0.17"/>
+      <circle cx="115.298" cy="101.424" r="0.17"/>
+      <circle cx="116.85" cy="118.05" r="0.17"/>
+      <circle cx="116.87" cy="110.069" r="0.17"/>
+      <circle cx="116.95" cy="122.35" r="0.17"/>
+      <circle cx="117" cy="100" r="0.17"/>
+      <circle cx="117.15" cy="108.34" r="0.17"/>
+      <circle cx="117.5" cy="113.45" r="0.17"/>
+      <circle cx="117.5" cy="119.9" r="0.17"/>
+      <circle cx="117.933" cy="108.068" r="0.17"/>
+      <circle cx="117.95" cy="110.809" r="0.17"/>
+      <circle cx="118.02" cy="106.349" r="0.17"/>
+      <circle cx="118.1" cy="112.85" r="0.17"/>
+      <circle cx="118.67" cy="102.714" r="0.17"/>
+      <circle cx="118.675" cy="119.775" r="0.17"/>
+      <circle cx="119.05" cy="101.05" r="0.17"/>
+      <circle cx="120.29" cy="106.579" r="0.17"/>
+      <circle cx="122.02" cy="104.089" r="0.17"/>
+      <circle cx="123.78" cy="107.399" r="0.17"/>
+      <circle cx="123.91" cy="111.229" r="0.17"/>
+      <circle cx="123.95" cy="104.7" r="0.17"/>
+      <circle cx="123.95" cy="108.96" r="0.17"/>
+    </g>
+    <g class="open" id="PTH-350um">
+      <circle cx="97.25" cy="101.98" r="0.175"/>
+      <circle cx="97.25" cy="102.78" r="0.175"/>
+      <circle cx="97.25" cy="107.06" r="0.175"/>
+      <circle cx="97.25" cy="107.86" r="0.175"/>
+      <circle cx="97.25" cy="112.14" r="0.175"/>
+      <circle cx="97.25" cy="112.94" r="0.175"/>
+      <circle cx="97.25" cy="117.22" r="0.175"/>
+      <circle cx="97.25" cy="118.02" r="0.175"/>
+      <circle cx="122.75" cy="113.46" r="0.175"/>
+      <circle cx="122.75" cy="114.26" r="0.175"/>
+      <circle cx="122.75" cy="116.66" r="0.175"/>
+      <circle cx="122.75" cy="117.46" r="0.175"/>
+    </g>
+    <g class="open" id="PTH-650um">
+      <circle cx="108.73" cy="120.5" r="0.325"/>
+      <circle cx="110" cy="120.5" r="0.325"/>
+      <circle cx="111.27" cy="120.5" r="0.325"/>
+    </g>
+    <g class="open" id="PTH-1500um">
+      <path d="M95.25 101.63a.75 .75 0 0 1 0 1.5" stroke-width=".11"/>
+      <path d="M95.25 106.71a.75 .75 0 0 1 0 1.5" stroke-width=".11"/>
+      <path d="M95.25 111.79a.75 .75 0 0 1 0 1.5" stroke-width=".11"/>
+      <path d="M95.25 116.87a.75 .75 0 0 1 0 1.5" stroke-width=".11"/>
+      <path d="M124.75 113.11a.75 .75 0 0 0 0 1.5" stroke-width=".11"/>
+      <path d="M124.75 116.31a.75 .75 0 0 0 0 1.5" stroke-width=".11"/>
+    </g>
+    <g class="open" id="PTH-600um">
+      <rect x="101.38" y="96.75" width="0.6" height="1.2" rx="0.3"/>
+      <rect x="101.38" y="100.68" width="0.6" height="1.7" rx="0.3"/>
+      <rect x="110.02" y="96.75" width="0.6" height="1.2" rx="0.3"/>
+      <rect x="110.02" y="100.68" width="0.6" height="1.7" rx="0.3"/>
+    </g>
+    <g class="open" id="NPTH-650um">
+      <circle cx="103.11" cy="101" r="0.325"/>
+      <circle cx="108.89" cy="101" r="0.325"/>
+    </g>
+    <g class="open" id="NPTH-3000um">
+      <circle cx="97.25" cy="97.25" r="1.5"/>
+      <circle cx="97.25" cy="122.75" r="1.5"/>
+      <circle cx="122.75" cy="97.25" r="1.5"/>
+      <circle cx="122.75" cy="122.75" r="1.5"/>
+    </g>
+  </g>
+  <text x="186" y="141" class="small">J1 / USB-C</text>
+  <text x="201" y="496" class="small thermal">U21</text>
+  <g transform="translate(710 144)">
+    <text class="heading">Epoxy-fill and copper-cap</text>
+    <text y="34" class="note">Planarize both sizes before plating.</text>
+    <circle cx="9" cy="84" r="8" class="thermal"/>
+    <text x="31" y="91" class="count">9 x 0.20 mm thermal holes</text>
+    <text x="31" y="120" class="note">U21 exposed pad 61, 3 x 3 array</text>
+    <text x="31" y="146" class="note">Include these ComponentDrill holes.</text>
+    <circle cx="9" cy="195" r="7" class="routing"/>
+    <text x="31" y="202" class="count">119 x 0.30 mm routing vias</text>
+    <text x="31" y="231" class="note">Include all vias in pads.</text>
+    <path d="M0 270H402" stroke="#bbcad4"/>
+    <text y="321" class="heading">Leave open</text>
+    <circle cx="9" cy="362" r="8" fill="white" stroke="#475b6b" stroke-width="2"/>
+    <text x="31" y="369" class="count">Plated holes and slots</text>
+    <text x="31" y="400" class="note">12 x 0.35 mm beside the castellations</text>
+    <text x="31" y="427" class="note">4 x 0.60 mm J1 shell slots</text>
+    <text x="31" y="454" class="note">3 x 0.65 mm J24 debug holes</text>
+    <text x="31" y="481" class="note">6 x 1.50 mm castellations at TP1-TP6</text>
+    <text x="31" y="534" class="count">Non-plated holes</text>
+    <text x="31" y="565" class="note">2 x 0.65 mm J1 locating holes</text>
+    <text x="31" y="592" class="note">4 x 3.00 mm mounting holes</text>
+  </g>
+</svg>

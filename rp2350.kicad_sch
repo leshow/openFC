@@ -2609,7 +2609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 58.42 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2690,7 +2690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 90.17 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2925,7 +2925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 269.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3006,7 +3006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 269.24 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3164,7 +3164,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 285.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3245,7 +3245,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 297.18 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3326,7 +3326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 308.61 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3407,7 +3407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 320.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3488,7 +3488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 331.47 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3569,7 +3569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 342.9 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3962,7 +3962,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 228.6 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4044,7 +4044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 279.4 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -4535,7 +4535,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 354.33 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4693,7 +4693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 27.94 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4774,7 +4774,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 217.17 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4932,7 +4932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 273.05 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5405,7 +5405,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 106.68 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 273.05 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5970,7 +5970,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 134.62 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -6205,7 +6205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 205.74 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6364,7 +6364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 38.1 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -7080,7 +7080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 106.68 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11815,7 +11815,7 @@
 (wire (pts (xy 243.84 156.21) (xy 259.08 156.21)) (stroke (width 0) (type default)) (uuid "6f76e09e-24d5-4307-b7df-e4cab1c70b89"))
 (label "STATUS_LED_N" (at 259.08 156.21 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "3994c25c-e975-4f1d-b3c4-bb8665236d5c"))
 (symbol (lib_id "Device:LED") (at 318.77 91.44 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0611f778-64e3-41a6-bdbf-f4078409d542") (property "Reference" "D2" (at 318.77 83.82 0) (effects (font (size 1.27 1.27))))(property "Value" "Green" (at 318.77 85.82 0) (effects (font (size 1.27 1.27))))(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 318.77 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Manufacturer" "Lite-On" (at 318.77 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "LTST-C190KGKT" (at 318.77 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C125094" (at 318.77 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(instances (project "openFC" (path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b" (reference "D2") (unit 1)))))
-(symbol (lib_id "Device:R") (at 335.28 91.44 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f95fb951-bc82-4c38-a15d-867aeb44bf61") (property "Reference" "R40" (at 335.28 83.82 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 335.28 85.82 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Manufacturer" "Yageo" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RC0402FR-071KL" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C2935237" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(instances (project "openFC" (path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b" (reference "R40") (unit 1)))))
+(symbol (lib_id "Device:R") (at 335.28 91.44 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f95fb951-bc82-4c38-a15d-867aeb44bf61") (property "Reference" "R40" (at 335.28 83.82 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 335.28 85.82 90) (effects (font (size 1.27 1.27))))(property "Footprint" "openFC:R_0402_1005Metric_NoSilk" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Manufacturer" "Yageo" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RC0402FR-071KL" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C2935237" (at 335.28 91.44 0) (hide yes) (effects (font (size 1.27 1.27))))(instances (project "openFC" (path "/b6e5cb49-34e4-42dd-add7-dd6884192c8d/66e86261-9f0b-4adb-8b7b-f4517db0764b" (reference "R40") (unit 1)))))
 (wire (pts (xy 322.58 91.44) (xy 331.47 91.44)) (stroke (width 0) (type default)) (uuid "eb31a562-cc74-46b5-95ab-b11fc2a6bb7f"))
 (wire (pts (xy 314.96 91.44) (xy 294.64 91.44)) (stroke (width 0) (type default)) (uuid "8e0c30fb-a694-4f7b-9077-0f9c3ed879bb"))
 (label "STATUS_LED_N" (at 294.64 91.44 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fff6494c-66eb-44d2-8d90-cd635e19688f"))
@@ -12039,7 +12039,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 241.3 36.83 0)
 			(hide yes)
 			(show_name no)

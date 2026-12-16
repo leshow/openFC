@@ -2583,7 +2583,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 151.892 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2889,7 +2889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 123.19 79.7052 0)
 			(hide yes)
 			(show_name no)
@@ -3078,7 +3078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "openFC:R_0402_1005Metric_NoSilk"
 			(at 129.032 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -3751,7 +3751,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "openFC:C_0402_1005Metric_NoSilk"
 			(at 92.4052 102.87 0)
 			(hide yes)
 			(show_name no)
