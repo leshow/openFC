@@ -10,19 +10,49 @@ The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on 
 
 USB-C marks the front of the airframe. The top silk shows the IMU axes. The status LED is on the underside beside the flash. Both inner layers carry ground. In1.Cu has a local cutout under the RP2350A switch node and inductor. In2.Cu provides a continuous ground reference there.
 
+## Assembly exports
+
+Use the same KiCad project for both assemblers. After a schematic edit, update the PCB from the schematic (F8), refill zones and save. Run the plugin for the assembler you plan to use. Keep each BOM and component placement list (CPL) with the Gerbers from the same export.
+
+| Assembler | Plugin and output | What to check |
+| --- | --- | --- |
+| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 34 distinct LCSC codes. The designator list includes unfitted parts. |
+| PCBWay | The reviewed export is in [production_pcbway/](production_pcbway/). Upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
+
+The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
+
+Both fitted BOMs and CPLs should have **72 placements per board, 42 top and 30 bottom**. R21 is DNP and explicitly excluded from the BOM and position files for both plugins. Its copper pads and paste openings remain. Request paste omission at R21. Fit R30, the 0 ohm flash link. J24 and TP1-TP13 are bare board features.
+
+### JLCPCB part matching
+
+After uploading a fresh BOM, recheck substitutions made in the cart. The KiCad fields retain the original parts. These alternatives were selected for the Rev 0.1 quote.
+
+| References | KiCad LCSC code | JLCPCB alternative | Specification |
+| --- | --- | --- | --- |
+| R22, R24, R26, R40, R42 | C2935237 | C11702 | 1 kOhm, 0402, 1% |
+| R23 | C2935238 | C25105 | 33 ohm, 0402, 1% |
+| U23 | C113767 | C97521 | Winbond W25Q128JVSIQ, SOIC-8, 208 mil |
+
+Check that C82453 is fitted at exactly six locations per board (C26, C27, C29, C43, C57 and C58). The toolkit splits these across two footprint names. If the cart combines the rows, check each reference appears once.
+
+### Placement checks
+
+The JLCPCB toolkit adds each symbol's hidden `FT Rotation Offset` to its automatic correction. The angles below are in degrees. Check them after exporting, especially after plugin or part changes. These corrections are based on the initial cart preview and still need confirmation in the updated placement preview.
+
+| Part | Side | FT offset | JLCPCB CPL | PCBWay CPL | Expected marking with USB-C at the top |
+| --- | --- | ---: | ---: | ---: | --- |
+| U21 | Front | -90 | 0 | 0 | Pin 1 upper left |
+| U1 | Front | 90 | 270 | 0 | Pin 1 upper left |
+| L21 | Front | 180 | 180 | 0 | Marked end left, toward R28 on +1V1 |
+| U2 | Back | -90 | 0 | 90 | Pin 1 lower left |
+| D1 | Back | 90 | 0 | 90 | Pin 1 lower left |
+| U4 | Back | 90 | 0 | 90 | Pin 1 lower left |
+
+View each side directly, with M1-M4 on the left on the front and on the right on the back. Check U5 pin 1 at lower left, X21 pin 1 at upper left, U3 and U23 pin 1 at lower left, and D2's cathode at the top. Verify J1's contact row, both locating posts and all four shell tabs line up with the pads, holes and slots. J1 has no position offset. Ask for a corrected assembly drawing if the preview disagrees with the numbered pads.
+
 ## Ordering from JLCPCB
 
-These instructions cover one Rev 0.1 design with assembly on both sides. For bare boards, skip the assembly files, assembly options and assembly remarks.
-
-### Files to upload
-
-Regenerate the production files together after any design change. Before uploading, check that `openFC-PTH.drl` in [openFC.zip](production/openFC.zip) contains **128 holes at 0.30 mm** and no smaller drill. An export with 0.20 mm holes predates the U21 update.
-
-Upload the ZIP for fabrication, [bom.csv](production/bom.csv) as the BOM and [positions.csv](production/positions.csv) as the CPL. The toolkit's `designators.csv` also lists unfitted parts and board features. Keep it and `netlist.ipc` for reference.
-
-- Export fresh Gerbers from KiCad. ZIP the four copper layers, both solder masks, both silkscreens, both paste layers and Edge.Cuts with separate plated and non-plated Excellon drill files. Use a common origin for all files. Upload a single board when JLCPCB is making the panel.
-- Upload the BOM and component placement list (CPL) separately. Include the LCSC part numbers in the BOM. Use millimeters and both sides for the CPL. Keep the Fabrication Toolkit's automatic translation enabled. Exclude DNP parts from **both** exports. The fitted lists should agree on 72 placements per board, 42 top and 30 bottom, with 34 distinct LCSC codes.
-- R21 is intentionally unpopulated. Its pads still appear in the paste artwork. R30 is the fitted 0 ohm flash link. J24 and TP1-TP13 are bare board features.
+For bare boards, skip the assembly files, assembly options and assembly remarks. Upload one board when JLCPCB is making the panel. Check the ZIP for four copper layers, both masks, both silkscreens, both paste layers, Edge.Cuts and separate plated and non-plated drills with a common origin. The plated drill file should contain **128 holes at 0.30 mm** and no smaller drill.
 
 ### Order selections
 
@@ -52,15 +82,14 @@ Epoxy-fill, planarize and copper-cap all 128 vias per board (0.30 mm drill), inc
 ### Copy into PCB assembly remarks
 
 ```text
-Keep panel tabs clear of TP1-TP6 and the J1 USB-C overhang. Omit R21 and its paste. Fit R30 (0 ohm). Align the marked end of L21 (AOTA-B201610S3R3-101-T) with the pin 1 dot (+1V1). Solder all four J1 shell tabs. Send both sides for placement review.
+Keep tabs clear of TP1-TP6 and J1. Omit R21 and its paste. Fit R30 (0 ohm). Match IC pin 1 to silk. L21 dot faces R28 (+1V1). Align J1 contacts and posts. Solder all 4 shell tabs. Send both sides for placement review.
 ```
 
 ### Before approving production
 
 1. Confirm the fill map covers all 119 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
-3. Check the top view with USB-C at the top. U1 pin 1 (GND) must be at the upper left beside its triangle. The 180 degree `FT Rotation Offset` on U1 cancels the toolkit's TSOT-23 correction, giving 0 degrees in this CPL. U21 pin 1 is at the upper left by the corner marker. The toolkit adds 90 degrees for the `QFN-` footprint prefix, so U21 should read 90 degrees in the CPL. L21's marked end faces left, toward R28. Match the component markings to the board in the placement preview.
-4. Check stock, substitutions, polarity and rotations against the PCB. Inspect U21, U5, U23, U2-U4, D1, D2, X21 and the angled R42. Verify J1 faces out over the edge. Check the confirmation deadlines in the order.
+3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T, R42 is diagonal and J1 faces out over the edge. Check the order's confirmation deadlines.
 
 ## Power and interfaces
 

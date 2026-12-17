@@ -2582,9 +2582,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "00000000-0000-0000-0000-00005edac067")
 		(property "Reference" "R21"
@@ -4501,7 +4501,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Raspberry Pi" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RP2350A" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C42411118" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Raspberry Pi" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "RP2350A" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C42411118" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "-90" (at 209.55 153.67 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 354.33 36.83 0)
@@ -6727,7 +6727,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Abracon" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "AOTA-B201610S3R3-101-T" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C42411119" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Abracon" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "AOTA-B201610S3R3-101-T" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C42411119" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "180" (at 226.06 101.6 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:ABM8_272")
 		(at 116.84 217.17 270)

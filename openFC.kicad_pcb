@@ -187,6 +187,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3e7efa2-a643-4aad-86b6-fab9cf38ceab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/66e86261-9f0b-4adb-8b7b-f4517db0764b/2334dac1-24a8-407c-9ab4-5e67708d6020")
 		(sheetname "/RP2350A/")
 		(sheetfile "rp2350.kicad_sch")
@@ -2240,7 +2253,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "180"
+		(property "FT Rotation Offset" "90"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3181,6 +3194,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d9cc97c-d3f4-4ea3-afa7-75650e93df73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c4ec5eb-0f75-4656-9eab-100ddf2f7481")
 			(effects
 				(font
 					(size 1 1)
@@ -14966,6 +14992,20 @@
 				(justify mirror)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6137af0f-2546-421f-9490-490e968b8d66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/66e86261-9f0b-4adb-8b7b-f4517db0764b/cb65737b-c4d2-49e0-be49-772f379f57ab/d3f1b724-d864-420e-a241-5c15615ac3cb")
 		(sheetname "/RP2350A/USB-C and logic power/")
@@ -16118,6 +16158,20 @@
 				(justify mirror)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7ffe155a-a45f-40b5-b762-4b42d29e280c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/b350e505-783c-4aac-8431-96f41cc5b494/46300987-799f-4075-b492-4b7715f691fc")
 		(sheetname "/ICM-42688-P/")
 		(sheetfile "imu.kicad_sch")
@@ -16763,7 +16817,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.93 0.47)
@@ -16925,6 +16979,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "05511e61-e7dd-47f4-9aef-9b16e048feb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2f53c839-8f20-4349-b966-4ca164b647bb")
 			(effects
 				(font
 					(size 1 1)
