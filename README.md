@@ -76,13 +76,13 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
 
 ```text
-Epoxy-fill, planarize and copper-cap all 128 vias per board (0.30 mm drill), including the 3 x 3 array under U21 pad 61. Leave all other holes and slots open. Plate the six 1.50 mm castellations at TP1-TP6.
+Epoxy-fill, planarize and copper-cap all 128 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
 ```
 
 ### Copy into PCB assembly remarks
 
 ```text
-Keep tabs clear of TP1-TP6 and J1. Omit R21 and its paste. Fit R30 (0 ohm). Match IC pin 1 to silk. L21 dot faces R28 (+1V1). Align J1 contacts and posts. Solder all 4 shell tabs. Send both sides for placement review.
+Keep tabs clear of TP1-TP6 and J1. Omit R21 and its paste. Fit R30 (0R). Match IC pin 1 to silk. L21 dot toward R28 (+1V1). Align J1 contacts/posts. Solder 4 shell tabs. Send both sides for review.
 ```
 
 ### Before approving production
