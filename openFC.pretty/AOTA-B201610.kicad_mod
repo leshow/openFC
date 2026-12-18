@@ -44,8 +44,8 @@
 (attr smd)
 (duplicate_pad_numbers_are_jumpers no)
 (fp_circle
-		(center -0.7 -1.27)
-		(end -0.55 -1.27)
+		(center -1.375 0.55)
+		(end -1.225 0.55)
 		(stroke
 			(width 0.01)
 			(type solid)
