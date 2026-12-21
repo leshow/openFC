@@ -2,6 +2,8 @@
 
 openFC is a four-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 is routed on both outer layers. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
 
+It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V battery input to 5v or 9v steady output), and the reference design for rp2350 and icm42688-P. All jammed one the same board
+
 ![KiCad render of openFC Rev 0.1 showing the USB-C port, RP2350A and edge pads](docs/openFC-rev-0.1.png)
 
 ## Mechanical layout
@@ -53,7 +55,7 @@ View each side directly, with M1-M4 on the left on the front and on the right on
 
 ## Ordering from JLCPCB
 
-For bare boards, skip the assembly files, assembly options and assembly remarks. Upload one board when JLCPCB is making the panel. Check the ZIP for four copper layers, both masks, both silkscreens, both paste layers, Edge.Cuts and separate plated and non-plated drills with a common origin. The plated drill file should contain **130 holes at 0.30 mm** and no smaller drill.
+The plated drill file should contain **130 holes at 0.30 mm** and no smaller drill.
 
 ### Order selections
 
@@ -64,7 +66,7 @@ For bare boards, skip the assembly files, assembly options and assembly remarks.
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
 | Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 130 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
-| Castellated Holes | **Yes**, six half-holes on two edges. Leave full edge plating and gold fingers off. |
+| Castellated Holes | **Yes**, six half-holes on **two** edges. Leave full edge plating and gold fingers off. |
 | PCB review | Enable **Confirm Production File**. |
 | PCB Assembly | **Standard**, **Both Sides**. Include J1 and its four plated shell slots in the assembly review. |
 | Assembly panel | Use **Panel by JLCPCB** with edge rails, tooling holes and fiducials. Request routed separation with mouse bites clear of USB-C and the castellations. Check the total assembled board count after panelization. |
