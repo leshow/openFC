@@ -1,6 +1,6 @@
 # openFC
 
-openFC is a six-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 is routed on both outer layers. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
+openFC is a six-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 uses both outer layers and In3.Cu for routing. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
 
 It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V battery input to 5v or 9v steady output), and the reference design for rp2350 and icm42688-P. All jammed one the same board
 
@@ -10,11 +10,11 @@ It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V bat
 
 The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on the 25.5 x 25.5 mm [openBLS_ESC](https://github.com/leshow/openBLS_ESC) mounting pattern. The nearest edge is 0.50 mm from each hole. Check the grommets, underside component clearance and USB plug access with the intended stack. The mounting centers match the ESC, but the edge pads have different positions and pitch. Wire them individually.
 
-USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2350A and the 5 V buck converter, above the IMU. All four inner layers carry ground. In1.Cu has a local cutout under the RP2350A switch node and inductor. In2.Cu provides a continuous ground reference there.
+USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2350A and the 5 V buck converter, above the IMU. In1.Cu, In2.Cu and In4.Cu are ground planes. In3.Cu carries signals with a ground pour around them. In1.Cu has a local cutout under the RP2350A switch node and inductor. In2.Cu provides a continuous ground reference there.
 
 ## Assembly exports
 
-**Six-layer branch.** The [initial quote](quotes/6_layer/) uses four inner ground planes. The existing archives in `production/` and `production_pcbway/` are four-layer exports. Generate a fresh six-layer export from the current board before ordering. Check the stackup and USB differential impedance with the fabricator.
+**Six-layer branch.** The [initial quote](quotes/6_layer/) predates the inner signal routing and is for price comparison only. The existing archives in `production/` and `production_pcbway/` are four-layer exports. Generate a fresh six-layer export from the current board before ordering. Check the stackup and USB differential impedance with the fabricator.
 
 Use the same KiCad project for both assemblers. After a schematic edit, update the PCB from the schematic (F8), refill zones and save. Run the plugin for the assembler you plan to use. Keep each BOM and component placement list (CPL) with the Gerbers from the same export.
 
@@ -57,7 +57,7 @@ View each side directly, with M1-M4 on the left on the front and on the right on
 
 ## Ordering from JLCPCB
 
-The plated drill file should contain **130 holes at 0.30 mm** and no smaller drill.
+The plated drill file should contain **123 holes at 0.30 mm** and no smaller drill.
 
 ### Order selections
 
@@ -66,7 +66,7 @@ The plated drill file should contain **130 holes at 0.30 mm** and no smaller dri
 | Board | FR-4, 6 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
 | Copper and stackup | Standard 6-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
-| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 130 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
+| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 123 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
 | Castellated Holes | **Yes**, six half-holes on **two** edges. Leave full edge plating and gold fingers off. |
 | PCB review | Enable **Confirm Production File**. |
@@ -81,7 +81,7 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
 
 ```text
-Epoxy-fill, planarize and copper-cap all 130 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
+Epoxy-fill, planarize and copper-cap all 123 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
 ```
 
 ### Copy into PCB assembly remarks
@@ -102,7 +102,7 @@ Omit R21 and J1, including solder paste. Fit R30 (0R). Orient L21 dot toward R28
 
 ### Before approving production
 
-1. Confirm the fill map covers all 121 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
+1. Confirm the fill map covers all 114 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
 3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T, R42 is diagonal and J1 faces out over the edge. Check the order's confirmation deadlines.
 
