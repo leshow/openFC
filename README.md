@@ -1,6 +1,6 @@
 # openFC
 
-openFC is a four-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 is routed on both outer layers. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
+openFC is a six-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 is routed on both outer layers. It has an RP2350A, 16 MB of external flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
 
 It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V battery input to 5v or 9v steady output), and the reference design for rp2350 and icm42688-P. All jammed one the same board
 
@@ -10,16 +10,18 @@ It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V bat
 
 The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on the 25.5 x 25.5 mm [openBLS_ESC](https://github.com/leshow/openBLS_ESC) mounting pattern. The nearest edge is 0.50 mm from each hole. Check the grommets, underside component clearance and USB plug access with the intended stack. The mounting centers match the ESC, but the edge pads have different positions and pitch. Wire them individually.
 
-USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2350A and the 5 V buck converter, above the IMU. Both inner layers carry ground. In1.Cu has a local cutout under the RP2350A switch node and inductor. In2.Cu provides a continuous ground reference there.
+USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2350A and the 5 V buck converter, above the IMU. All four inner layers carry ground. In1.Cu has a local cutout under the RP2350A switch node and inductor. In2.Cu provides a continuous ground reference there.
 
 ## Assembly exports
+
+**Six-layer branch.** The [initial quote](quotes/6_layer/) uses four inner ground planes. The existing archives in `production/` and `production_pcbway/` are four-layer exports. Generate a fresh six-layer export from the current board before ordering. Check the stackup and USB differential impedance with the fabricator.
 
 Use the same KiCad project for both assemblers. After a schematic edit, update the PCB from the schematic (F8), refill zones and save. Run the plugin for the assembler you plan to use. Keep each BOM and component placement list (CPL) with the Gerbers from the same export.
 
 | Assembler | Plugin and output | What to check |
 | --- | --- | --- |
 | JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 34 distinct LCSC codes. The designator list includes unfitted parts. |
-| PCBWay | The reviewed export is in [production_pcbway/](production_pcbway/). Upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
+| PCBWay | After a fresh export to [production_pcbway/](production_pcbway/), upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
 
 The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
 
@@ -61,8 +63,8 @@ The plated drill file should contain **130 holes at 0.30 mm** and no smaller dri
 
 | Setting | Selection |
 | --- | --- |
-| Board | FR-4, 4 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
-| Copper and stackup | Standard 4-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
+| Board | FR-4, 6 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
+| Copper and stackup | Standard 6-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
 | Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 130 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
