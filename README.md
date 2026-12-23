@@ -84,8 +84,18 @@ Epoxy-fill, planarize and copper-cap all 130 vias (0.30 mm drill) per board, inc
 
 ### Copy into PCB assembly remarks
 
+**JLCPCB installs J1 (default)**
+
 ```text
-Keep tabs clear of TP1-TP6 and J1. Omit R21 and its paste. Fit R30 (0R). Match IC pin 1 to silk. L21 dot toward R28 (+1V1). Align J1 contacts/posts. Solder 4 shell tabs. Send both sides for review.
+Omit R21 and its paste. Fit R30 (0R). Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
+```
+
+**Hand-soldering J1 yourself**
+
+Uncheck J1 (C165948) on the component matching page and use this remark instead.
+
+```text
+Omit R21 and J1, including solder paste. Fit R30 (0R). Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
 ```
 
 ### Before approving production
