@@ -1506,11 +1506,11 @@
 	(footprint "openFC:R_0402_1005Metric_NoSilk"
 		(layer "F.Cu")
 		(uuid "0e2a749f-1eb5-45fa-84a0-62148b5bb2e1")
-		(at 116.55 113.3 135)
+		(at 115.25 113.639376 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R42"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "745e9c29-ec1e-425e-acf1-4abdacd0631a")
@@ -1522,7 +1522,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1.17 135)
+			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "ae7c57a1-bead-4923-933b-6031fc647e5c")
 			(effects
@@ -1533,7 +1533,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cc5ca7e8-b7a7-4466-b7ee-bdd8751c9958")
@@ -1544,7 +1544,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62cd2d20-136c-4789-9c7c-c2d1b4fce808")
@@ -1555,7 +1555,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2b7c2af2-2973-484f-9d77-3bcfeb9f62ea")
@@ -1567,7 +1567,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1580,7 +1580,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-071KL"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1593,7 +1593,7 @@
 			)
 		)
 		(property "LCSC" "C2935237"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1642,7 +1642,7 @@
 			(uuid "6c0a3212-44a9-49c7-9e28-958bdeac2334")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e539d9eb-0a47-4ed3-b11f-5e7c5497851e")
 			(effects
@@ -1653,7 +1653,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.509999 0 135)
+			(at -0.509999 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1662,7 +1662,7 @@
 			(uuid "0acb6af0-cf10-43e0-b647-58ec06ff93d4")
 		)
 		(pad "2" smd roundrect
-			(at 0.509999 0 135)
+			(at 0.509999 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -21021,20 +21021,20 @@
 		(uuid "e14191f6-f167-4d97-ae9c-7e2754cfcff2")
 	)
 	(segment
-		(start 116.071248 114.5)
-		(end 116.910624 113.660624)
+		(start 114.899375 114.5)
+		(end 115.25 114.149375)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/RP2350A/IMU_CLKIN")
-		(uuid "149d0734-657a-47e7-884e-9c5d27b306ac")
+		(uuid "84f66583-869d-4a44-8fff-eb3aa811acc1")
 	)
 	(segment
 		(start 112.3 114.5)
-		(end 116.071248 114.5)
+		(end 114.899375 114.5)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/RP2350A/IMU_CLKIN")
-		(uuid "163d01b3-10b5-4f77-8c20-59e5efa45bc2")
+		(uuid "a0c8e184-d48b-44c5-9d94-6634416b0b58")
 	)
 	(segment
 		(start 100.5 114.5)
@@ -23966,6 +23966,14 @@
 		(uuid "1a02baee-9cc2-4764-9350-ed52a6cab614")
 	)
 	(segment
+		(start 115.25 113.129377)
+		(end 115.25 112.01)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U5-INT2{slash}FSYNC{slash}CLKIN)")
+		(uuid "2b16f549-9815-4f8c-999f-f45bc2cae83c")
+	)
+	(segment
 		(start 115.872824 111.387176)
 		(end 115.25 112.01)
 		(width 0.2)
@@ -24020,14 +24028,6 @@
 		(layer "F.Cu")
 		(net "Net-(U5-INT2{slash}FSYNC{slash}CLKIN)")
 		(uuid "924a5aec-ac13-4bb9-85fc-5af2fb7fb78b")
-	)
-	(segment
-		(start 116.189376 112.939376)
-		(end 115.25 112.01)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U5-INT2{slash}FSYNC{slash}CLKIN)")
-		(uuid "f7d92f27-d009-4143-9213-b043b38f0935")
 	)
 	(segment
 		(start 110.730928 109.480928)

@@ -14,7 +14,7 @@ USB-C marks the front of the airframe. The top silk shows the IMU axes. The gree
 
 ## Assembly exports
 
-**Six-layer branch.** The [initial quote](quotes/6_layer/) predates the inner signal routing and is for price comparison only. The existing archives in `production/` and `production_pcbway/` are four-layer exports. Generate a fresh six-layer export from the current board before ordering. Check the stackup and USB differential impedance with the fabricator.
+**Six-layer branch.** The [initial quote](quotes/6_layer/) predates the inner signal routing and is for price comparison only. Before ordering, verify the Gerber ZIP has six copper layers, including In3.Cu and In4.Cu, and matches the current board. Check the stackup and USB differential impedance with the fabricator.
 
 Use the same KiCad project for both assemblers. After a schematic edit, update the PCB from the schematic (F8), refill zones and save. Run the plugin for the assembler you plan to use. Keep each BOM and component placement list (CPL) with the Gerbers from the same export.
 
@@ -104,7 +104,7 @@ Omit R21 and J1, including solder paste. Fit R30 (0R). Orient L21 dot toward R28
 
 1. Confirm the fill map covers all 114 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
-3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T, R42 is diagonal and J1 faces out over the edge. Check the order's confirmation deadlines.
+3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
 
 ## Power and interfaces
 
