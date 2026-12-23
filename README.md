@@ -19,7 +19,7 @@ Use the same KiCad project for both assemblers. After a schematic edit, update t
 | Assembler | Plugin and output | What to check |
 | --- | --- | --- |
 | JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 34 distinct LCSC codes. The designator list includes unfitted parts. |
-| PCBWay | The reviewed export is in [production_pcbway/](production_pcbway/). Upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
+| PCBWay | After a fresh export to [production_pcbway/](production_pcbway/), upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
 
 The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
 
@@ -102,7 +102,7 @@ Omit R21 and J1, including solder paste. Fit R30 (0R). Orient L21 dot toward R28
 
 1. Confirm the fill map covers all 121 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
-3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T, R42 is diagonal and J1 faces out over the edge. Check the order's confirmation deadlines.
+3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
 
 ## Power and interfaces
 
