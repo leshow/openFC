@@ -1,4 +1,30 @@
-> **Front-only layout trial. Do not order from this branch.** The 70 placements on the PCB are on the front. Both production folders, the via map, images and ordering instructions below still describe the two-sided board at 26f25ed. Use that commit for the matching two-sided files. This trial needs a fresh export, assembly orientation checks and bench validation.
+> **Front-only assembly trial. Do not order from this branch.** The PCB has 70 front placements and no back paste. The production folders, via map, image and order instructions below come from the earlier two-sided design at 26f25ed. Use 4226bc7 on `6_layer` for the matching two-sided design and production files with the X7R C55. Regenerate every manufacturing file and check the assembly preview before using this trial.
+
+## Front assembly review
+
+This trial keeps the six copper layers, 29.5 mm outline, 30 part numbers and all 70 fitted parts. The back still carries traces. R is reset and B is BOOTSEL. Hold B while tapping R to enter the USB bootloader with power already applied. Treat 73642a6 as an intermediate placement only. It omitted three thermal vias. This revision restores all nine.
+
+| Check | Two-sided 4226bc7 | Front-only trial |
+| --- | ---: | ---: |
+| Front / rear placements | 44 / 26 | 70 / 0 |
+| Vias, all 0.30 mm drill | 118 | 145 |
+| Routed segments | 668 | 599 |
+| Total trace length, excluding vias and zones | 726.80 mm | 707.41 mm |
+| C50 to U4 input | 2.38 mm | 2.40 mm |
+| C51 to U4 bypass | 1.92 mm | 1.37 mm |
+| C52 to U4 output | 1.92 mm | 2.01 mm |
+| C37 to U21 pin 44 | 0.74 mm | 1.16 mm |
+| C38 to U21 pin 20 | 2.99 mm | 1.39 mm |
+| C57 to U21 pin 23 | 1.81 mm | 3.02 mm |
+| C30 to U21 pin 23 | 1.97 mm | 3.96 mm |
+
+Capacitor distances are pad center to pad center. C50, C51 and C52 connect directly to U4 on the front. The receiver supply now branches at C42 beside the power mux. The regulated IMU feed changes layers at C52. The sensor-side power and ground connections, C53-C55 positions, body keepouts, SPI clock, MOSI, MISO and INT1 routing are preserved. Chip select and part of the incoming external clock have changed. The RP2354A switching regulator and its layer 2 cutout stay in place. C57 uses two vias on the path from pin 23.
+
+The trial passes KiCad ERC, DRC, connectivity and schematic parity after zone refill and reopen. Both assembly plugins report 70 front placements. Check U2, U3, U4 and D1 orientations in the actual assembly preview. The USB ESD connections have changed. See [ST's USBLC6-2 routing guidance](https://www.st.com/resource/en/datasheet/usblc6-2.pdf). Verify USB enumeration and boot, the 1.1 V rail under changing MCU load and the IMU noise floor under USB and battery power before flying. Compare stationary gyro logs at identical sample rates and filter settings with motors off and then running with props removed.
+
+C55 is Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402. It follows the [TDK bypass table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22). Nominal capacitance does not establish the effective value under bias. The [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf) needs over 0.47 uF effective at each pin. The [MIC5319](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf#page=11) specifies at least 1 uF input and 2.2 uF output. Bias and load transient margin remain unverified.
+
+## Earlier two-sided design and ordering reference
 
 # openFC
 
