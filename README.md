@@ -1,3 +1,5 @@
+> **Front-only layout trial. Do not order from this branch.** The 70 placements on the PCB are on the front. Both production folders, the via map, images and ordering instructions below still describe the two-sided board at 26f25ed. Use that commit for the matching two-sided files. This trial needs a fresh export, assembly orientation checks and bench validation.
+
 # openFC
 
 openFC is a six-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 uses both outer layers and In3.Cu for routing. It has an RP2354A with 2 MB of integrated flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
