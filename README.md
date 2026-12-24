@@ -12,6 +12,8 @@ The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on 
 
 USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2354A and the 5 V buck converter, above the IMU. In1.Cu, In2.Cu and In4.Cu are ground planes. In3.Cu carries signals with a ground pour around them. In1.Cu has a local cutout under the RP2354A switch node and inductor. In2.Cu provides a continuous ground reference there.
 
+See [electrical checks before flight](#electrical-checks-before-flight) for the open 5 V inductor issue.
+
 ## Assembly exports
 
 **Six-layer branch.** The [initial quote](quotes/6_layer/) predates the RP2354A and inner signal routing and is for price comparison only. Before ordering, verify the Gerber ZIP has six copper layers, including In3.Cu and In4.Cu, and matches the current board. Check the stackup and USB differential impedance with the fabricator.
@@ -20,7 +22,7 @@ Use the same KiCad project for both assemblers. After a schematic edit, update t
 
 | Assembler | Plugin and output | What to check |
 | --- | --- | --- |
-| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 30 distinct LCSC codes. The designator list includes bare board features. |
+| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 29 distinct LCSC codes. The designator list includes bare board features. |
 | PCBWay | After a fresh export to [production_pcbway/](production_pcbway/), upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
 
 The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
@@ -38,7 +40,7 @@ After uploading a fresh BOM, recheck substitutions made in the cart. The KiCad f
 
 Use C307331 (100 nF, 50 V, X7R, 0402) for all 16 positions, including C3 and C4 in the BEC. Fit R3 and R43 with C25741 (100 kOhm, 1%, 0402).
 
-For the IMU, fit C55 with C2997286 (Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402). Keep C54 at 100 nF and C53 at 10 nF. These match [TDK’s bypass capacitor table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22).
+Fit C40, C41, C42 and C55 with C2997286 (Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402). Keep C54 at 100 nF and C53 at 10 nF. These match [TDK’s bypass capacitor table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22).
 
 Check that C82453 is fitted at exactly six locations per board (C26, C27, C29, C43, C57 and C58). The toolkit splits these across two footprint names. If the cart combines the rows, check each reference appears once.
 
@@ -126,6 +128,17 @@ Use a 5 V receiver with 3.3 V UART signals. Wire TX1 (GP4) to receiver RX and RX
 The VTX 5V pad (TP11) uses the battery-powered BEC output. The VTX CTRL pad (TP13) connects to GP28 (UART0 TX) for single-wire control on compatible analog transmitters. Check that the control line is 3.3 V compatible before wiring it. TP13 connects directly to the MCU with no level shifter. Connect the analog camera directly to the external VTX. Confirm the video devices' supply ratings before connecting the 5 V rail.
 
 GP26 (ADC0) measures raw VBAT through R44 (33 kOhm) and R45 (10 kOhm). C56 (100 nF) filters the divider midpoint. Multiply the measured ADC voltage by 4.30 for pack voltage. A fully charged 3S LiPo at 12.60 V gives 2.93 V at GP26. For an unscaled 12-bit reading, use `pack_volts = raw / 4095.0 * adc_reference_volts * 4.30`, with a nominal 3.3 V reference. Compare the reading with a meter during bring-up.
+
+## Electrical checks before flight
+
+**L1 needs review before ordering.** The 5 V buck has no validated 3 A board rating. [TI, sections 7.5 and 9.2.2.4](https://www.ti.com/lit/ds/symlink/lmr51430.pdf#page=18) calls for inductor saturation current above the high-side peak current limit. That limit is 4.76 A typical and 6.68 A maximum. The [FTC303018D4R7MBCA table](https://atta.szlcsc.com/upload/public/pdf/source/20231019/B5E0F432965A5C2228E278E158E2A8B1.pdf#page=15) gives 4.7 A typical saturation and 3.4 A typical thermal current. This leaves an overload and short-circuit risk even if the intended load is small. For a design that meets the worst-case limit, qualify an inductor above 6.68 A across tolerance and temperature and check the land pattern, DCR and loop layout.
+
+At 12.6 V in, 4.98 V out, 1.1 MHz and 4.7 uH, ideal buck ripple is about 0.58 A peak-to-peak. A 1 A total 5 V load would give about 1.29 A peak in normal continuous operation. Count the FC, receiver and VTX together. Motor current flows through the ESC. Check 5 V at the lowest loaded 2S voltage and on a full 3S pack. The taps for VBAT and USB detection are dividers and provide no surge clamping.
+
+- C40, C41 and C42 share C55's 2.2 uF, 10 V X7R part. C40 is directly on USB VBUS, C41 is on the BEC output and C42 is on SYS_IN. [TI's TPS2116 guidance](https://www.ti.com/lit/ds/symlink/tps2116.pdf#page=16) allows more input bypass and recommends at least 0.1 uF on the output for linear soft start. C42, C50 and C58 total 16.9 uF nominal on SYS_IN. Check USB inrush and rail droop during handover with the intended receiver. R35/R36 set the nominal priority threshold to 4.30 V (about 3.90 to 4.72 V using the reference limits and 1% resistors, excluding hysteresis and leakage).
+- Verify effective capacitance under bias, temperature and tolerance. The [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf#page=3) needs over 0.47 uF effective at both pins. Check C58 at the highest SYS_IN voltage and C43 at 3.3 V. The [MIC5319](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf#page=11) calls for at least 1 uF input and 2.2 uF output. C50 and C52 are each 10 uF nominal. C51 is the 100 nF reference bypass.
+- [TDK's electrical specifications](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=14) list a monotonic 10%-90% supply rise in 0.01 to 3 ms and 10 mV peak-to-peak supply noise. Keep MCU outputs to the IMU high impedance until its rail is up and allow at least 1 ms after power-up before register access. Compare stationary gyro logs with USB, battery and motors running without propellers. Check GP28 stays high impedance while the VTX is unpowered.
+- X21, R22 and C23/C24 match the [Raspberry Pi crystal circuit](https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008280-DS-2-hardware-design-with-rp2350.pdf#page=14). Two 15 pF capacitors give 7.5 pF in series, leaving about 2.5 pF of stray capacitance for the 10 pF load. Verify cold starts, USB boot and operation under load. Check the 1.1 V rail during MCU load changes.
 
 ## Boot and firmware
 

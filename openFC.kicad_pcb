@@ -13255,7 +13255,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "2.2u"
 			(at 0 -1.16 270)
 			(layer "B.Fab")
 			(uuid "a2283d3a-818a-4707-b74d-988646a1c7b5")
@@ -13318,7 +13318,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM155R61A105KE15D"
+		(property "MPN" "GRM155Z71A225KE01D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -13332,7 +13332,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C76999"
+		(property "LCSC" "C2997286"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15678,7 +15678,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "2.2u"
 			(at 0 -1.16 90)
 			(layer "B.Fab")
 			(uuid "d274df5d-d3ff-4402-aeb2-161d6f8b47d9")
@@ -15741,7 +15741,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM155R61A105KE15D"
+		(property "MPN" "GRM155Z71A225KE01D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15755,7 +15755,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C76999"
+		(property "LCSC" "C2997286"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17439,7 +17439,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "2.2u"
 			(at 0 -1.16 270)
 			(layer "B.Fab")
 			(uuid "0c4f838d-dd15-4578-ab84-38e8ae2c6242")
@@ -17502,7 +17502,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM155R61A105KE15D"
+		(property "MPN" "GRM155Z71A225KE01D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -17516,7 +17516,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C76999"
+		(property "LCSC" "C2997286"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
