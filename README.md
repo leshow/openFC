@@ -12,12 +12,12 @@ With USB-C at the top, the **three bottom-right VTX pads** are 5V (TP11, battery
 
 Hold B (BOOTSEL) and tap R (reset) for USB boot with power already applied.
 
-| Check | Two-sided 6_layer | Front-only trial |
+| Check | Two-sided 6_layer | Front-only 6_layer_single_sided |
 | --- | ---: | ---: |
 | Front / rear placements | 44 / 26 | 70 / 0 |
-| Vias, all 0.30 mm drill | 118 | 136 |
-| Routed segments | 668 | 588 |
-| Total trace length, excluding vias and zones | 726.80 mm | 700.23 mm |
+| Vias, all 0.30 mm drill | 118 | 135 |
+| Routed segments | 668 | 572 |
+| Total trace length, excluding vias and zones | 726.80 mm | 691.55 mm |
 | C50 to U4 input | 2.38 mm | 2.40 mm |
 | C51 to U4 bypass | 1.92 mm | 1.37 mm |
 | C52 to U4 output | 1.92 mm | 2.01 mm |
@@ -30,9 +30,9 @@ Capacitor distances are pad center to pad center. C50, C51 and C52 connect direc
 
 The RP2354A switching regulator and its layer 2 cutout stay in place. C57 and C30 connect to pin 23 entirely on the front. Each has a local ground via. R22 moved to clear this path. X21 moved 0.45 mm toward the MCU to clear the receiver legend. C38 connects directly to pin 20 on the front with a via in its ground pad. XOUT to R22 is 4.65 mm, up from 3.72 mm in the first front-only layout. The crystal and both load capacitors connect on the front. Check cold starts and USB boot with the 12 MHz crystal.
 
-The main USB data pair stays on the front. The D1 protection branch on D- still uses two vias. D1 has a ground via in pad 2. The VBUS feed to pad 5 is shorter than in the first front-only layout. Check the [ST USBLC6-2 layout guidance](https://www.st.com/resource/en/datasheet/usblc6-2.pdf#page=6) and treat ESD immunity as untested.
+The USB power detection trace (USB_PRESENT) runs 20.00 mm from the divider to the MCU using the front and In3.Cu. The main USB data pair stays on the front. The D1 protection branch on D- still uses two vias. D1 has a ground via in pad 2. The VBUS feed to pad 5 is shorter than in the first front-only layout. Check the [ST USBLC6-2 layout guidance](https://www.st.com/resource/en/datasheet/usblc6-2.pdf#page=6) and treat ESD immunity as untested.
 
-The trial passes KiCad ERC, DRC, connectivity and schematic parity after zone refill and reopen. Both assembly plugins report 70 front placements. Check U2, U3, U4 and D1 orientations in the actual assembly preview.
+The front-only board passes KiCad ERC, DRC, connectivity and schematic parity after zone refill and reopen. Both assembly plugins report 70 front placements. Check U2, U3, U4 and D1 orientations in the actual assembly preview.
 
 ## Mechanical layout
 
@@ -91,7 +91,7 @@ View each side directly, with M1-M4 on the left on the front and on the right on
 
 ## Ordering from JLCPCB
 
-The plated drill file should contain **136 holes at 0.30 mm** and no smaller drill.
+Use the files from `6_layer_single_sided` for front-only assembly. The plated drill file should contain **135 holes at 0.30 mm** and no smaller drill.
 
 ### Order selections
 
@@ -100,7 +100,7 @@ The plated drill file should contain **136 holes at 0.30 mm** and no smaller dri
 | Board | FR-4, 6 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
 | Copper and stackup | Standard 6-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
-| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 136 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
+| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 135 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
 | Castellated Holes | **Yes**, six half-holes on **two** edges. Leave full edge plating and gold fingers off. |
 | PCB review | Enable **Confirm Production File**. |
@@ -115,7 +115,7 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
 
 ```text
-Epoxy-fill, planarize and copper-cap all 136 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
+Epoxy-fill, planarize and copper-cap all 135 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
 ```
 
 ### Copy into PCB assembly remarks
@@ -136,7 +136,7 @@ Top assembly only. Fit RP2354A at U21. Omit J1 and its paste. Orient L21 dot tow
 
 ### Before approving production
 
-1. Confirm the fill map covers all 127 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
+1. Confirm the fill map covers all 126 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
 3. Review stock, substitutions and the front placement using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
 
