@@ -680,7 +680,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1177,7 +1177,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "RP2350A"
+(symbol "RP2354A"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1194,7 +1194,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RP2350A"
+		(property "Value" "RP2354A"
 			(at 23.495 -29.845 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1226,7 +1226,7 @@
 				)
 			)
 		)
-		(property "Description" "RP2350A MCU, Dual Cortex M33/Hazard3, QFN-60"
+		(property "Description" "RP2354A MCU, Dual Cortex M33/Hazard3, 2 MB stacked flash, QFN-60"
 			(at -2.54 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1248,7 +1248,7 @@
 				)
 			)
 		)
-		(symbol "RP2350A_0_1"
+		(symbol "RP2354A_0_1"
 			(rectangle
 				(start -30.48 27.94)
 				(end 30.48 -27.94)
@@ -1261,7 +1261,7 @@
 				)
 			)
 		)
-		(symbol "RP2350A_1_1"
+		(symbol "RP2354A_1_1"
 			(pin power_in line
 				(at -34.29 17.78 0)
 				(length 3.81)
