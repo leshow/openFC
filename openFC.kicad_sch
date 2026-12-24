@@ -1340,7 +1340,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "66e86261-9f0b-4adb-8b7b-f4517db0764b")
-		(property "Sheetname" "RP2350A"
+		(property "Sheetname" "RP2354A"
 			(at 88.9 111.06 0)
 			(show_name no)
 			(do_not_autoplace no)

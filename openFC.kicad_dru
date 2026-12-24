@@ -5,27 +5,23 @@
   (constraint clearance (min 0.15mm)))
 
 (rule "RP2350 fine signal traces"
-  (condition "A.Type == 'Track' && (A.NetName == '/RP2350A/QSPI_SD1' || A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/USB_PRESENT' || A.NetName == '/RP2350A/STATUS_LED_N')")
+  (condition "A.Type == 'Track' && (A.NetName == '/RP2354A/IMU_CLKIN' || A.NetName == '/RP2354A/USB_PRESENT' || A.NetName == '/RP2354A/STATUS_LED_N')")
   (constraint track_width (min 0.15mm)))
 
 (rule "RP2350 fine signal trace spacing"
-  (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/QSPI_SD1' || A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/USB_PRESENT' || A.NetName == '/RP2350A/STATUS_LED_N')")
+  (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2354A/IMU_CLKIN' || A.NetName == '/RP2354A/USB_PRESENT' || A.NetName == '/RP2354A/STATUS_LED_N')")
   (constraint clearance (min 0.15mm)))
 
-(rule "3V3 necks at the flash resistors"
+(rule "3V3 fanout near C35"
   (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width <= 0.151mm")
   (constraint track_width (min 0.15mm)))
-(rule "0402 flash resistor pad to 3V3 neck"
-  (condition "A.Type == 'Track' && A.NetName == '+3V3' && A.Width <= 0.151mm && B.Type == 'Pad' && (B.Reference == 'R29' || B.Reference == 'R30')")
-  (constraint clearance (min 0.15mm)))
-
-(rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2350A/IMU_CLKIN' || A.NetName == '/RP2350A/IMU_INT1' || A.NetName == '/RP2350A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2350A/QSPI_SS' || A.NetName == '/RP2350A/RX_UART_TX')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
+(rule "U21 signal fanout" (condition "A.Type == 'Track' && A.Width <= 0.151mm && (A.NetName == '/RP2354A/IMU_CLKIN' || A.NetName == '/RP2354A/IMU_INT1' || A.NetName == '/RP2354A/RX_UART_RX' || A.NetName == '/DSHOT1' || A.NetName == '/DSHOT2' || A.NetName == '/RP2354A/QSPI_SS' || A.NetName == '/RP2354A/RX_UART_TX')") (constraint clearance (min 0.15mm)) (constraint track_width (min 0.15mm)))
 
 (rule "R4 regulator copper"
   (condition "A.Type == 'Zone' && (A.Name == 'VREG LX' || A.Name == 'VREG output' || A.Name == 'VREG VIN')")
   (constraint clearance (min 0.15mm)))
 (rule "R4 regulator fanout"
-  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '+1V1' || A.NetName == '/RP2350A/VREG_AVDD')")
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '+1V1' || A.NetName == '/RP2354A/VREG_AVDD')")
   (constraint track_width (min 0.15mm))
   (constraint clearance (min 0.15mm)))
 (rule "R4 inductor pad spacing"
@@ -36,11 +32,11 @@
   (constraint track_width (min 0.15mm))
   (constraint clearance (min 0.15mm)))
 (rule "USB CC2 breakout"
-  (condition "A.Type == 'Track' && A.Width == 0.15mm && A.NetName == '/RP2350A/USB-C and logic power/CC2'")
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && A.NetName == '/RP2354A/USB-C and logic power/CC2'")
   (constraint track_width (min 0.15mm))
   (constraint clearance (min 0.15mm)))
 (rule "MCU to IMU escape"
-  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '/RP2350A/IMU_MOSI' || A.NetName == '/RP2350A/IMU_SCK' || A.NetName == '/RP2350A/IMU_MISO' || A.NetName == '/ICM-42688-P/IMU_CS' || A.NetName == '/RP2350A/RUN' || A.NetName == '/RP2350A/VBAT_ADC' || A.NetName == '/VTX_CTRL')")
+  (condition "A.Type == 'Track' && A.Width == 0.15mm && (A.NetName == '/RP2354A/IMU_MOSI' || A.NetName == '/RP2354A/IMU_SCK' || A.NetName == '/RP2354A/IMU_MISO' || A.NetName == '/ICM-42688-P/IMU_CS' || A.NetName == '/RP2354A/RUN' || A.NetName == '/RP2354A/VBAT_ADC' || A.NetName == '/VTX_CTRL')")
   (constraint track_width (min 0.15mm))
   (constraint clearance (min 0.15mm)))
 (rule "C35 power neck"

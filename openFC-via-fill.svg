@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" viewBox="0 0 1160 780" role="img" aria-labelledby="title desc">
   <title id="title">openFC 6-layer via fill instructions</title>
-  <desc id="desc">Top view. Epoxy-fill, planarize and copper-cap all 123 vias with 0.30 mm drills, including nine under U21. Leave every other hole and slot open.</desc>
+  <desc id="desc">Top view. Epoxy-fill, planarize and copper-cap all 118 vias with 0.30 mm drills, including nine under U21. Leave every other hole and slot open.</desc>
   <style>
     text {font-family:Arial,Helvetica,sans-serif;fill:#172e43}
     .heading {font-size:27px;font-weight:bold}
@@ -37,24 +37,19 @@
       <circle cx="99.5" cy="109.2" r="0.17"/>
       <circle cx="100.2" cy="109.05" r="0.17"/>
       <circle cx="100.372677" cy="118.891371" r="0.17"/>
-      <circle cx="100.71" cy="108.18" r="0.17"/>
       <circle cx="100.88" cy="114.1" r="0.17"/>
       <circle cx="100.88" cy="114.88" r="0.17"/>
       <circle cx="100.895" cy="112.895" r="0.17"/>
       <circle cx="100.9" cy="112.1" r="0.17"/>
       <circle cx="100.979" cy="119.434" r="0.17"/>
       <circle cx="101.005" cy="105.775" r="0.17"/>
-      <circle cx="101.46" cy="108.16" r="0.17"/>
       <circle cx="101.94" cy="103.15" r="0.17"/>
       <circle cx="102.0" cy="122.7" r="0.17"/>
       <circle cx="102.043199" cy="115.118153" r="0.17"/>
       <circle cx="102.055" cy="103.94" r="0.17"/>
       <circle cx="102.115" cy="107.415" r="0.17"/>
-      <circle cx="102.25" cy="109.94587" r="0.17"/>
-      <circle cx="102.74" cy="115.055" r="0.17"/>
       <circle cx="103.305" cy="104.095" r="0.17"/>
       <circle cx="103.44265" cy="115.101925" r="0.17"/>
-      <circle cx="103.55" cy="109.9" r="0.17"/>
       <circle cx="103.74" cy="119.06" r="0.17"/>
       <circle cx="103.775" cy="106.74" r="0.17"/>
       <circle cx="104.335" cy="106.96" r="0.17"/>
@@ -192,13 +187,13 @@
   <text x="201" y="496" class="small thermal">U21</text>
   <g transform="translate(710 144)">
     <text class="heading">Epoxy-fill and copper-cap</text>
-    <text y="34" class="note">Planarize all 123 vias before plating.</text>
+    <text y="34" class="note">Planarize all 118 vias before plating.</text>
     <circle cx="9" cy="84" r="8" class="thermal"/>
     <text x="31" y="91" class="count">9 x 0.30 mm thermal vias</text>
     <text x="31" y="120" class="note">U21 exposed pad 61, 3 x 3 array</text>
     <text x="31" y="146" class="note">Keep the capped pad surface flat.</text>
     <circle cx="9" cy="195" r="7" class="routing"/>
-    <text x="31" y="202" class="count">114 x 0.30 mm routing vias</text>
+    <text x="31" y="202" class="count">109 x 0.30 mm routing vias</text>
     <text x="31" y="231" class="note">Include all vias in pads.</text>
     <path d="M0 270H402" stroke="#bbcad4"/>
     <text y="321" class="heading">Leave open</text>

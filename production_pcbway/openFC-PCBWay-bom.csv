@@ -20,7 +20,6 @@ R1,1,13.7k,R_0402_1005Metric_NoSilk,,0402WGF1372TCE,,smt,Resistor,C25854,UNI-ROY
 R23,1,33,R_0402_1005Metric_NoSilk,,RC0402FR-0733RL,,smt,"Resistor, Chip, 33R, M1005, 63mW, 1%",C2935238,Yageo,SMD_2terminal_chip_molded,,
 "R27, R28",2,27,R_0402_1005Metric_NoSilk,,RC0402FR-0727RL,,smt,"Resistor, Chip, 27R, M1005, 63mW, 1%",C138021,Yageo,SMD_2terminal_chip_molded,,
 R3,1,100k,R_0402_1005Metric_NoSilk,,0402WGF1003TCE,,smt,Resistor,C25741,UNI-ROYAL,,,
-R30,1,0,R_0402_1005Metric_NoSilk,,RC0402JR-070RL,,smt,"Resistor, Chip, 0R, M1005, 63mW, +50mR",C60485,Yageo,SMD_2terminal_chip_molded,,
 "R31, R32, R33, R34",4,5.1k,R_0402_1005Metric_NoSilk,,RC0402FR-075K1L,,smt,,C105872,Yageo,SMD_2terminal_chip_molded,,
 "R35, R44",2,33k,R_0402_1005Metric_NoSilk,,RC0402FR-0733KL,,smt,,C138003,Yageo,SMD_2terminal_chip_molded,,
 "R36, R41, R45",3,10k,R_0402_1005Metric_NoSilk,,RC0402FR-0710KL,,smt,,C60490,Yageo,SMD_2terminal_chip_molded,,
@@ -28,8 +27,7 @@ R43,1,100k,R_0402_1005Metric_NoSilk,,RC0402FR-07100KL,,smt,,C60491,Yageo,SMD_2te
 "SW21, SW22",2,434133025816,SW_Wurth_434133025816,,434133025816,,smt,"Tactile Pushbutton, SPST, N.O., 4.2x3.2x2.5mm",C5504987,Wurth Elektronik,,,DNU
 U1,1,LMR51430YFDDCR,TSOT-23-6,,LMR51430YFDDCR,,smt,"4.5-V to 36-V, 3-A synchronous buck converter with 40-µA IQ, SOT-23-6",C5219261,Texas Instruments,,90,
 U2,1,TPS2116DRLR,SOT-583-8,,TPS2116DRLR,,smt,,C3235557,Texas Instruments,,-90,
-U21,1,RP2350A,QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_BoardVias,,RP2350A,,smt,"RP2350A MCU, Dual Cortex M33/Hazard3, QFN-60",C42411118,Raspberry Pi,package/no_lead,-90,
-U23,1,W25Q128JVSIQ,SOIC-8_5.3x5.3mm_P1.27mm,,W25Q128JVSIQ,,smt,"Serial NOR Flash, QSPI, 3V, 128Mbit, SOIC-8",C113767,Winbond,package/gullwing,,
+U21,1,RP2354A,QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm_BoardVias,,RP2354A,,smt,"RP2354A MCU, Dual Cortex M33/Hazard3, 2 MB stacked flash, QFN-60",C41378174,Raspberry Pi,package/no_lead,-90,
 U3,1,TLV75533PDBVR,SOT-23-5,,TLV75533PDBVR,,smt,,C404027,Texas Instruments,package/gullwing,,
 U4,1,MIC5319-3.3YD5,TSOT-23-5,,MIC5319-3.3YD5-TR,,smt,,C145388,Microchip,package/gullwing,90,
 U5,1,ICM-42688-P,LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,,ICM-42688-P,,smt,,C1850418,TDK InvenSense,package/no_lead,,
