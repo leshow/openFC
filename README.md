@@ -1,44 +1,46 @@
-> **Front-only assembly trial. Do not order from this branch.** The PCB has 70 front placements and no back paste. The production folders, via map, image and order instructions below come from the earlier two-sided design at 26f25ed. Use 4226bc7 on `6_layer` for the matching two-sided design and production files with the X7R C55. Regenerate every manufacturing file and check the assembly preview before using this trial.
-
-## Front assembly review
-
-This trial keeps the six copper layers, 29.5 mm outline, 30 part numbers and all 70 fitted parts. The back still carries traces. R is reset and B is BOOTSEL. Hold B while tapping R to enter the USB bootloader with power already applied. Treat 73642a6 as an intermediate placement only. It omitted three thermal vias. This revision restores all nine.
-
-| Check | Two-sided 4226bc7 | Front-only trial |
-| --- | ---: | ---: |
-| Front / rear placements | 44 / 26 | 70 / 0 |
-| Vias, all 0.30 mm drill | 118 | 145 |
-| Routed segments | 668 | 599 |
-| Total trace length, excluding vias and zones | 726.80 mm | 707.41 mm |
-| C50 to U4 input | 2.38 mm | 2.40 mm |
-| C51 to U4 bypass | 1.92 mm | 1.37 mm |
-| C52 to U4 output | 1.92 mm | 2.01 mm |
-| C37 to U21 pin 44 | 0.74 mm | 1.16 mm |
-| C38 to U21 pin 20 | 2.99 mm | 1.39 mm |
-| C57 to U21 pin 23 | 1.81 mm | 3.02 mm |
-| C30 to U21 pin 23 | 1.97 mm | 3.96 mm |
-
-Capacitor distances are pad center to pad center. C50, C51 and C52 connect directly to U4 on the front. The receiver supply now branches at C42 beside the power mux. The regulated IMU feed changes layers at C52. The sensor-side power and ground connections, C53-C55 positions, body keepouts, SPI clock, MOSI, MISO and INT1 routing are preserved. Chip select and part of the incoming external clock have changed. The RP2354A switching regulator and its layer 2 cutout stay in place. C57 uses two vias on the path from pin 23.
-
-The trial passes KiCad ERC, DRC, connectivity and schematic parity after zone refill and reopen. Both assembly plugins report 70 front placements. Check U2, U3, U4 and D1 orientations in the actual assembly preview. The USB ESD connections have changed. See [ST's USBLC6-2 routing guidance](https://www.st.com/resource/en/datasheet/usblc6-2.pdf). Verify USB enumeration and boot, the 1.1 V rail under changing MCU load and the IMU noise floor under USB and battery power before flying. Compare stationary gyro logs at identical sample rates and filter settings with motors off and then running with props removed.
-
-C55 is Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402. It follows the [TDK bypass table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22). Nominal capacitance does not establish the effective value under bias. The [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf) needs over 0.47 uF effective at each pin. The [MIC5319](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf#page=11) specifies at least 1 uF input and 2.2 uF output. Bias and load transient margin remain unverified.
-
-## Earlier two-sided design and ordering reference
-
 # openFC
 
 openFC is a six-layer flight controller for a 2-3S quad, designed for Rust/Embassy and a custom Betaflight configuration. Rev 0.1 uses both outer layers and In3.Cu for routing. It has an RP2354A with 2 MB of integrated flash, an ICM-42688-P IMU, a 5 V buck converter and USB-C. Hardware and firmware still need bench validation.
 
-It's based on my [openBEC](https://github.com/leshow/open_BEC) design (3-30V battery input to 5v or 9v steady output), and the reference design for rp2350 and icm42688-P. All jammed one the same board
+All 70 parts mount on the front. The back carries copper and silkscreen. This prototype uses the [openBEC](https://github.com/leshow/open_BEC) power stage and the RP2350 and ICM-42688-P reference designs.
 
 ![KiCad render of openFC Rev 0.1 showing the USB-C port, RP2354A and edge pads](docs/openFC-rev-0.1.png)
 
+## Front assembly review
+
+With USB-C at the top, the **three bottom-right VTX pads** are 5V (TP11, battery-powered BEC), G (TP12) and CTRL (TP13, GP28). The four pads to their left are for the receiver. The two 5 V feeds must stay separate. The back silkscreen boxes identify the RX and VTX groups. The front has individual pad labels. Solder the wires on the front.
+
+Hold B (BOOTSEL) and tap R (reset) for USB boot with power already applied.
+
+| Check | Two-sided 6_layer | Front-only trial |
+| --- | ---: | ---: |
+| Front / rear placements | 44 / 26 | 70 / 0 |
+| Vias, all 0.30 mm drill | 118 | 136 |
+| Routed segments | 668 | 588 |
+| Total trace length, excluding vias and zones | 726.80 mm | 700.23 mm |
+| C50 to U4 input | 2.38 mm | 2.40 mm |
+| C51 to U4 bypass | 1.92 mm | 1.37 mm |
+| C52 to U4 output | 1.92 mm | 2.01 mm |
+| C37 to U21 pin 44 | 0.74 mm | 1.16 mm |
+| C38 to U21 pin 20 | 2.99 mm | 2.75 mm |
+| C57 to U21 pin 23 | 1.81 mm | 2.25 mm |
+| C30 to U21 pin 23 | 1.97 mm | 3.10 mm |
+
+Capacitor distances are pad center to pad center. C50, C51 and C52 connect directly to U4 on the front. The receiver supply now branches at C42 beside the power mux. The regulated IMU feed changes layers at C52. The sensor-side power and ground connections, C53-C55 positions, body keepouts, SPI clock, MOSI, MISO and INT1 routing are preserved. Chip select and part of the incoming external clock have changed.
+
+The RP2354A switching regulator and its layer 2 cutout stay in place. C57 and C30 connect to pin 23 entirely on the front. Each has a local ground via. R22 moved to clear this path. X21 moved 0.45 mm toward the MCU to clear the receiver legend. C38 connects directly to pin 20 on the front with a via in its ground pad. XOUT to R22 is 4.65 mm, up from 3.72 mm in the first front-only layout. The crystal and both load capacitors connect on the front. Check cold starts and USB boot with the 12 MHz crystal.
+
+The main USB data pair stays on the front. The D1 protection branch on D- still uses two vias. D1 has a ground via in pad 2. The VBUS feed to pad 5 is shorter than in the first front-only layout. Check the [ST USBLC6-2 layout guidance](https://www.st.com/resource/en/datasheet/usblc6-2.pdf#page=6) and treat ESD immunity as untested.
+
+The trial passes KiCad ERC, DRC, connectivity and schematic parity after zone refill and reopen. Both assembly plugins report 70 front placements. Check U2, U3, U4 and D1 orientations in the actual assembly preview.
+
 ## Mechanical layout
 
-The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on the 25.5 x 25.5 mm [openBLS_ESC](https://github.com/leshow/openBLS_ESC) mounting pattern. The nearest edge is 0.50 mm from each hole. Check the grommets, underside component clearance and USB plug access with the intended stack. The mounting centers match the ESC, but the edge pads have different positions and pitch. Wire them individually.
+The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on the 25.5 x 25.5 mm [openBLS_ESC](https://github.com/leshow/openBLS_ESC) mounting pattern. The nearest edge is 0.50 mm from each hole. Check the grommets, wire clearance and USB plug access with the intended stack. The mounting centers match the ESC, but the edge pads have different positions and pitch. Wire them individually.
 
-USB-C marks the front of the airframe. The top silk shows the IMU axes. The green status LED (D2) is on the front between the RP2354A and the 5 V buck converter, above the IMU. In1.Cu, In2.Cu and In4.Cu are ground planes. In3.Cu carries signals with a ground pour around them. In1.Cu has a local cutout under the RP2354A switch node and inductor. In2.Cu provides a continuous ground reference there.
+USB-C marks the front of the airframe. The rear silk shows the IMU axes, battery polarity and SWD pinout. The green status LED (D2) is on the front between the RP2354A and the 5 V buck converter, above the IMU. In1.Cu, In2.Cu and In4.Cu are ground planes. In3.Cu carries signals with a ground pour around them. In1.Cu has a local cutout under the RP2354A switch node and inductor. In2.Cu provides a continuous ground reference there.
+
+See [electrical checks before flight](#electrical-checks-before-flight) for the open 5 V inductor issue.
 
 ## Assembly exports
 
@@ -48,12 +50,12 @@ Use the same KiCad project for both assemblers. After a schematic edit, update t
 
 | Assembler | Plugin and output | What to check |
 | --- | --- | --- |
-| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 30 distinct LCSC codes. The designator list includes bare board features. |
+| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 29 distinct LCSC codes. The designator list includes bare board features. |
 | PCBWay | After a fresh export to [production_pcbway/](production_pcbway/), upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
 
 The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
 
-Both fitted BOMs and CPLs should have **70 placements per board, 44 top and 26 bottom**. Fit U21 as RP2354A (C41378174). An RP2350A would have no boot flash on this board. J24 and TP1-TP13 are bare board features.
+Both fitted BOMs and CPLs should have **70 placements per board, 70 top and 0 bottom**. Fit U21 as RP2354A (C41378174). An RP2350A would have no boot flash on this board. J24 and TP1-TP13 are bare board features.
 
 ### JLCPCB part matching
 
@@ -65,6 +67,8 @@ After uploading a fresh BOM, recheck substitutions made in the cart. The KiCad f
 | R23 | C2935238 | C25105 | 33 ohm, 0402, 1% |
 
 Use C307331 (100 nF, 50 V, X7R, 0402) for all 16 positions, including C3 and C4 in the BEC. Fit R3 and R43 with C25741 (100 kOhm, 1%, 0402).
+
+Fit C40, C41, C42 and C55 with C2997286 (Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402). Keep C54 at 100 nF and C53 at 10 nF. These match [TDK’s bypass capacitor table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22).
 
 Check that C82453 is fitted at exactly six locations per board (C26, C27, C29, C43, C57 and C58). The toolkit splits these across two footprint names. If the cart combines the rows, check each reference appears once.
 
@@ -78,15 +82,16 @@ The JLCPCB toolkit adds each symbol's hidden `FT Rotation Offset` to its automat
 | U1 | Front | 90 | 270 | 0 | Pin 1 upper left |
 | L21 | Front | 180 | 180 | 0 | Dot at lower left, toward R28 on +1V1 |
 | D2 | Front | 0 | 270 | -90 | Cathode (pad 1) toward USB-C |
-| U2 | Back | -90 | 0 | 90 | Pin 1 lower left |
-| D1 | Back | 90 | 0 | 90 | Pin 1 lower left |
-| U4 | Back | 90 | 0 | 90 | Pin 1 lower left |
+| U2 | Front | -90 | 0 | 90 | Pin 1 lower left |
+| D1 | Front | 90 | 90 | 180 | Pin 1 lower right |
+| U3 | Front | 0 | 0 | 180 | Pin 1 lower right |
+| U4 | Front | 90 | 90 | 180 | Pin 1 lower right |
 
-View each side directly, with M1-M4 on the left on the front and on the right on the back. Check U5 pin 1 at lower left, X21 pin 1 at upper left, and U3 pin 1 at lower left. Verify J1's contact row, both locating posts and all four shell tabs line up with the pads, holes and slots. J1 has no position offset. Ask for a corrected assembly drawing if the preview disagrees with the numbered pads.
+View each side directly, with M1-M4 on the left on the front and on the right on the back. Check U5 pin 1 at lower left and X21 pin 1 at upper left. Verify J1's contact row, both locating posts and all four shell tabs line up with the pads, holes and slots. J1 has no position offset. Ask for a corrected assembly drawing if the preview disagrees with the numbered pads.
 
 ## Ordering from JLCPCB
 
-The plated drill file should contain **118 holes at 0.30 mm** and no smaller drill.
+The plated drill file should contain **136 holes at 0.30 mm** and no smaller drill.
 
 ### Order selections
 
@@ -95,13 +100,13 @@ The plated drill file should contain **118 holes at 0.30 mm** and no smaller dri
 | Board | FR-4, 6 layers, 1.6 mm, 1 design, 29.5 x 29.5 mm per board |
 | Copper and stackup | Standard 6-layer stackup, 1 oz outer and 0.5 oz inner copper. No controlled impedance specified. |
 | Mask, legend and finish | Green solder mask, white silkscreen and ENIG recommended for this prototype. Remove the order number if offered. |
-| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 118 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
+| Minimum via hole / diameter | **0.30 / 0.50 mm** minimum. All 136 vias have a 0.30 mm drill and either a 0.50 or 0.60 mm copper diameter. |
 | Via Covering | **Epoxy-Filled & Capped**. The board has vias in solder pads. |
 | Castellated Holes | **Yes**, six half-holes on **two** edges. Leave full edge plating and gold fingers off. |
 | PCB review | Enable **Confirm Production File**. |
-| PCB Assembly | **Standard**, **Both Sides**. Include J1 and its four plated shell slots in the assembly review. |
+| PCB Assembly | **Standard**, **Top Side only**. Include J1 and its four plated shell slots in the assembly review. |
 | Assembly panel | Use **Panel by JLCPCB** with edge rails, tooling holes and fiducials. Request routed separation with mouse bites clear of USB-C and the castellations. Check the total assembled board count after panelization. |
-| Assembly review | Enable **Confirm Parts Placement** and review both sides. |
+| Assembly review | Enable **Confirm Parts Placement** and review all 70 top placements. |
 
 JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and fiducials. The single board is smaller. Have JLCPCB confirm the panel layout before production. See [PCB capabilities](https://jlcpcb.com/capabilities/Capabilities?type=1), [assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities) and [panelization for assembly](https://jlcpcb.com/help/article/panelizing-your-pcb-for-assembly).
 
@@ -110,7 +115,7 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
 
 ```text
-Epoxy-fill, planarize and copper-cap all 118 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
+Epoxy-fill, planarize and copper-cap all 136 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
 ```
 
 ### Copy into PCB assembly remarks
@@ -118,7 +123,7 @@ Epoxy-fill, planarize and copper-cap all 118 vias (0.30 mm drill) per board, inc
 **JLCPCB installs J1 (default)**
 
 ```text
-Fit RP2354A at U21. Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
+Top assembly only. Fit RP2354A at U21. Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
 ```
 
 **Hand-soldering J1 yourself**
@@ -126,14 +131,14 @@ Fit RP2354A at U21. Orient L21 dot toward R28. Keep panel tabs clear of castella
 Uncheck J1 (C165948) on the component matching page and use this remark instead.
 
 ```text
-Fit RP2354A at U21. Omit J1 and its paste. Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
+Top assembly only. Fit RP2354A at U21. Omit J1 and its paste. Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
 ```
 
 ### Before approving production
 
-1. Confirm the fill map covers all 109 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
+1. Confirm the fill map covers all 127 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
-3. Review stock, substitutions and both sides using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
+3. Review stock, substitutions and the front placement using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
 
 ## Power and interfaces
 
@@ -152,6 +157,17 @@ Use a 5 V receiver with 3.3 V UART signals. Wire TX1 (GP4) to receiver RX and RX
 The VTX 5V pad (TP11) uses the battery-powered BEC output. The VTX CTRL pad (TP13) connects to GP28 (UART0 TX) for single-wire control on compatible analog transmitters. Check that the control line is 3.3 V compatible before wiring it. TP13 connects directly to the MCU with no level shifter. Connect the analog camera directly to the external VTX. Confirm the video devices' supply ratings before connecting the 5 V rail.
 
 GP26 (ADC0) measures raw VBAT through R44 (33 kOhm) and R45 (10 kOhm). C56 (100 nF) filters the divider midpoint. Multiply the measured ADC voltage by 4.30 for pack voltage. A fully charged 3S LiPo at 12.60 V gives 2.93 V at GP26. For an unscaled 12-bit reading, use `pack_volts = raw / 4095.0 * adc_reference_volts * 4.30`, with a nominal 3.3 V reference. Compare the reading with a meter during bring-up.
+
+## Electrical checks before flight
+
+**L1 needs review before ordering.** The 5 V buck has no validated 3 A board rating. [TI, sections 7.5 and 9.2.2.4](https://www.ti.com/lit/ds/symlink/lmr51430.pdf#page=18) calls for inductor saturation current above the high-side peak current limit. That limit is 4.76 A typical and 6.68 A maximum. The [FTC303018D4R7MBCA table](https://atta.szlcsc.com/upload/public/pdf/source/20231019/B5E0F432965A5C2228E278E158E2A8B1.pdf#page=15) gives 4.7 A typical saturation and 3.4 A typical thermal current. This leaves an overload and short-circuit risk even if the intended load is small. For a design that meets the worst-case limit, qualify an inductor above 6.68 A across tolerance and temperature and check the land pattern, DCR and loop layout.
+
+At 12.6 V in, 4.98 V out, 1.1 MHz and 4.7 uH, ideal buck ripple is about 0.58 A peak-to-peak. A 1 A total 5 V load would give about 1.29 A peak in normal continuous operation. Count the FC, receiver and VTX together. Motor current flows through the ESC. Check 5 V at the lowest loaded 2S voltage and on a full 3S pack. The taps for VBAT and USB detection are dividers and provide no surge clamping.
+
+- C40, C41 and C42 share C55's 2.2 uF, 10 V X7R part. C40 is directly on USB VBUS, C41 is on the BEC output and C42 is on SYS_IN. [TI's TPS2116 guidance](https://www.ti.com/lit/ds/symlink/tps2116.pdf#page=16) allows more input bypass and recommends at least 0.1 uF on the output for linear soft start. C42, C50 and C58 total 16.9 uF nominal on SYS_IN. Check USB inrush and rail droop during handover with the intended receiver. R35/R36 set the nominal priority threshold to 4.30 V (about 3.90 to 4.72 V using the reference limits and 1% resistors, excluding hysteresis and leakage).
+- Verify effective capacitance under bias, temperature and tolerance. The [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf#page=3) needs over 0.47 uF effective at both pins. Check C58 at the highest SYS_IN voltage and C43 at 3.3 V. The [MIC5319](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf#page=11) calls for at least 1 uF input and 2.2 uF output. C50 and C52 are each 10 uF nominal. C51 is the 100 nF reference bypass.
+- [TDK's electrical specifications](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=14) list a monotonic 10%-90% supply rise in 0.01 to 3 ms and 10 mV peak-to-peak supply noise. Keep MCU outputs to the IMU high impedance until its rail is up and allow at least 1 ms after power-up before register access. Compare stationary gyro logs with USB, battery and motors running without propellers. Check GP28 stays high impedance while the VTX is unpowered.
+- X21, R22 and C23/C24 match the [Raspberry Pi crystal circuit](https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008280-DS-2-hardware-design-with-rp2350.pdf#page=14). Two 15 pF capacitors give 7.5 pF in series, leaving about 2.5 pF of stray capacitance for the 10 pF load. Verify cold starts, USB boot and operation under load. Check the 1.1 V rail during MCU load changes.
 
 ## Boot and firmware
 
