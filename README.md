@@ -20,7 +20,7 @@ Use the same KiCad project for both assemblers. After a schematic edit, update t
 
 | Assembler | Plugin and output | What to check |
 | --- | --- | --- |
-| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 32 distinct LCSC codes. The designator list includes bare board features. |
+| JLCPCB | Fabrication Toolkit writes to [production/](production/). Enable automatic translation, zone refill and DNP exclusion. | Upload `openFC.zip`, `bom.csv` and `positions.csv`. Check 30 distinct LCSC codes. The designator list includes bare board features. |
 | PCBWay | After a fresh export to [production_pcbway/](production_pcbway/), upload `openFC-PCBWay-gerber.zip`, `openFC-PCBWay-bom.csv` and `openFC-PCBWay-positions.csv`. | Check the manufacturer and MPN columns. The plugin uses KiCad rotations directly. Ignore the `FT Rotation Offset` column in the BOM. |
 
 The PCBWay plugin writes new exports to `pcbway_production/<timestamp>/`. After checking a new export, move its four files together into `production_pcbway/` and replace the `openFC.kicad_pcb_` filename prefix with `openFC-PCBWay-`. Keep the IPC netlist for reference. In the Gerber viewer, treat `openFC-User_Comments.gbr` as reference only. Its four 6 mm circles show mounting clearances. The actual mounting holes are 3 mm NPTH.
@@ -35,6 +35,8 @@ After uploading a fresh BOM, recheck substitutions made in the cart. The KiCad f
 | --- | --- | --- | --- |
 | R22, R24, R26, R40, R42 | C2935237 | C11702 | 1 kOhm, 0402, 1% |
 | R23 | C2935238 | C25105 | 33 ohm, 0402, 1% |
+
+Use C307331 (100 nF, 50 V, X7R, 0402) for all 16 positions, including C3 and C4 in the BEC. Fit R3 and R43 with C25741 (100 kOhm, 1%, 0402).
 
 Check that C82453 is fitted at exactly six locations per board (C26, C27, C29, C43, C57 and C58). The toolkit splits these across two footprint names. If the cart combines the rows, check each reference appears once.
 

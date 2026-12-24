@@ -680,7 +680,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

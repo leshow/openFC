@@ -2104,7 +2104,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 90.17 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2129,7 +2129,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 90.17 133.35 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:GND")
 		(at 90.17 138.43 0)
@@ -2578,7 +2578,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 285.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2603,7 +2603,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 285.75 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 297.18 36.83 0)
@@ -2659,7 +2659,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 297.18 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2684,7 +2684,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 297.18 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 308.61 36.83 0)
@@ -2740,7 +2740,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 308.61 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2765,7 +2765,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 308.61 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 320.04 36.83 0)
@@ -2821,7 +2821,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 320.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2846,7 +2846,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 320.04 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 331.47 36.83 0)
@@ -2902,7 +2902,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 331.47 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2927,7 +2927,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 331.47 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:C_100n")
 		(at 342.9 36.83 0)
@@ -2983,7 +2983,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 342.9 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3008,7 +3008,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 342.9 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:Power")
 		(at 299.72 135.89 0)
@@ -3376,7 +3376,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 228.6 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3401,7 +3401,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 228.6 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:R_1k")
 		(at 279.4 215.9 90)
@@ -3949,7 +3949,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 354.33 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3974,7 +3974,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 354.33 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:GND")
 		(at 95.25 227.33 0)
@@ -4188,7 +4188,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 217.17 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4213,7 +4213,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 217.17 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:Power")
 		(at 205.74 107.95 0)
@@ -5619,7 +5619,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 205.74 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5644,7 +5644,7 @@
 				)
 			)
 		)
-	(property "Manufacturer" "Murata" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "GRM155R71E104KE14D" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C77014" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(property "Manufacturer" "Samsung Electro-Mechanics" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "MPN" "CL05B104KB54PNC" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27))))(property "LCSC" "C307331" (at 205.74 36.83 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(symbol
 		(lib_id "RP2350_Reference:Power")
 		(at 246.38 87.63 0)
@@ -7170,7 +7170,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 25V, X7R"
+		(property "Description" "Capacitor, MLCC, 100nF, 10%, M1005, 50V, X7R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
