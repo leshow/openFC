@@ -38,6 +38,8 @@ After uploading a fresh BOM, recheck substitutions made in the cart. The KiCad f
 
 Use C307331 (100 nF, 50 V, X7R, 0402) for all 16 positions, including C3 and C4 in the BEC. Fit R3 and R43 with C25741 (100 kOhm, 1%, 0402).
 
+For the IMU, fit C55 with C2997286 (Murata GRM155Z71A225KE01D, 2.2 uF, 10 V, X7R, 10%, 0402). Keep C54 at 100 nF and C53 at 10 nF. These match [TDK’s bypass capacitor table](https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf#page=22).
+
 Check that C82453 is fitted at exactly six locations per board (C26, C27, C29, C43, C57 and C58). The toolkit splits these across two footprint names. If the cart combines the rows, check each reference appears once.
 
 ### Placement checks

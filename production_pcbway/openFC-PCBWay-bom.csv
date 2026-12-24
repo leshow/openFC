@@ -8,7 +8,7 @@
 "C40, C41, C42",3,1u,C_0402_1005Metric_NoSilk,,GRM155R61A105KE15D,,smt,,C76999,Murata,SMD_2terminal_chip_molded,,
 "C5, C6",2,22uF 25V,C_0805_2012Metric,,CL21A226MAQNNNE,,smt,Unpolarized capacitor,C45783,Samsung Electro-Mechanics,,,
 C53,1,10n,C_0402_1005Metric_NoSilk,,GRM155R71C103KA01D,,smt,,C85735,Murata,SMD_2terminal_chip_molded,,
-C55,1,2.2u,C_0402_1005Metric_NoSilk,,GRM155C71A225KE11D,,smt,,C385030,Murata,SMD_2terminal_chip_molded,,
+C55,1,2.2u,C_0402_1005Metric_NoSilk,,GRM155Z71A225KE01D,,smt,"Capacitor, MLCC, 2.2uF, 10%, M1005, 10V, X7R",C2997286,Murata,SMD_2terminal_chip_molded,,
 D1,1,USBLC6-2SC6,SOT-23-6,,USBLC6-2SC6,,smt,,C7519,STMicroelectronics,package/gullwing,90,
 D2,1,Green,LED_0603_1608Metric,,LTST-C190KGKT,,smt,,C125094,Lite-On,SMD_2terminal_chip_molded,,
 J1,1,USB-C USB 2.0,USB_C_Receptacle_HRO_TYPE-C-31-M-12_openFC,,TYPE-C-31-M-12,,smt,,C165948,Korean Hroparts,,,

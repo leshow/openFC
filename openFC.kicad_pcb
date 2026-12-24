@@ -3676,7 +3676,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor, MLCC, 2.2uF, 10%, M1005, 10V, X7R"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3712,7 +3712,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155C71A225KE11D"
+		(property "MPN" "GRM155Z71A225KE01D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3725,7 +3725,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C385030"
+		(property "LCSC" "C2997286"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
