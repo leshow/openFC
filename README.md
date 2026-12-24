@@ -131,7 +131,7 @@ Epoxy-fill and copper-cap all 0.30 mm vias.
 **JLCPCB installs J1 (default)**
 
 ```text
-Top assembly only. Fit RP2354A at U21. Orient L21 dot toward R28. Q1 single lead and D2 cathode face right with USB-C up. Keep panel tabs clear of castellations and USB-C.
+Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
 ```
 
 **Hand-soldering J1 yourself**
@@ -139,7 +139,7 @@ Top assembly only. Fit RP2354A at U21. Orient L21 dot toward R28. Q1 single lead
 Uncheck J1 (C165948) on the component matching page and use this remark instead.
 
 ```text
-Top assembly only. Fit RP2354A at U21. Omit J1 and its paste. Orient L21 dot toward R28. Q1 single lead and D2 cathode face right with USB-C up. Keep panel tabs clear of castellations and USB-C.
+Omit J1 and its paste. Orient L21 dot toward R28. Keep panel tabs clear of castellations and USB-C.
 ```
 
 ### Before approving production
