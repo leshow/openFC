@@ -40,7 +40,7 @@ The board is 29.5 x 29.5 mm. Four 3.0 mm non-plated holes accept M2 grommets on 
 
 USB-C marks the front of the airframe. The rear silk shows the IMU axes, battery polarity and SWD pinout. The green status LED (D2) is on the front between the RP2354A and the 5 V buck converter, above the IMU. In1.Cu, In2.Cu and In4.Cu are ground planes. In3.Cu carries signals with a ground pour around them. In1.Cu has a local cutout under the RP2354A switch node and inductor. In2.Cu provides a continuous ground reference there.
 
-See [electrical checks before flight](#electrical-checks-before-flight) for the open 5 V inductor issue.
+See [electrical checks before flight](#electrical-checks-before-flight) for power and sensor tests.
 
 ## Assembly exports
 
@@ -160,9 +160,11 @@ GP26 (ADC0) measures raw VBAT through R44 (33 kOhm) and R45 (10 kOhm). C56 (100 
 
 ## Electrical checks before flight
 
-**L1 needs review before ordering.** The 5 V buck has no validated 3 A board rating. [TI, sections 7.5 and 9.2.2.4](https://www.ti.com/lit/ds/symlink/lmr51430.pdf#page=18) calls for inductor saturation current above the high-side peak current limit. That limit is 4.76 A typical and 6.68 A maximum. The [FTC303018D4R7MBCA table](https://atta.szlcsc.com/upload/public/pdf/source/20231019/B5E0F432965A5C2228E278E158E2A8B1.pdf#page=15) gives 4.7 A typical saturation and 3.4 A typical thermal current. This leaves an overload and short-circuit risk even if the intended load is small. For a design that meets the worst-case limit, qualify an inductor above 6.68 A across tolerance and temperature and check the land pattern, DCR and loop layout.
+**5 V load check.** The existing 4.7 uH L1 has margin at the expected load. With a full 3S pack (12.6 V), 4.98 V output and 1.1 MHz switching, a 1 A load gives an estimated 1.29 A peak through L1. Count the FC, receiver and any equipment powered from the VTX pad. The ESC supplies the motors.
 
-At 12.6 V in, 4.98 V out, 1.1 MHz and 4.7 uH, ideal buck ripple is about 0.58 A peak-to-peak. A 1 A total 5 V load would give about 1.29 A peak in normal continuous operation. Count the FC, receiver and VTX together. Motor current flows through the ESC. Check 5 V at the lowest loaded 2S voltage and on a full 3S pack. The taps for VBAT and USB detection are dividers and provide no surge clamping.
+Before flight, check the 5 V rail and the temperature of U1 and L1 with the intended peripherals at the lowest loaded 2S voltage and on a full 3S pack. The board has no validated 3 A rating. The VBAT and USB sense dividers provide no surge clamping.
+
+**Fault protection.** During an overload or short, L1 can saturate before U1 limits current. [L1's datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20231019/B5E0F432965A5C2228E278E158E2A8B1.pdf#page=15) lists 4.7 A typical saturation current and 3.4 A typical thermal current. [TI, sections 7.5 and 9.2.2.4](https://www.ti.com/lit/ds/symlink/lmr51430.pdf#page=18) specifies a saturation current above the peak current limit (4.76 A typical, 6.68 A maximum). Fault tolerance remains unverified.
 
 - C40, C41 and C42 share C55's 2.2 uF, 10 V X7R part. C40 is directly on USB VBUS, C41 is on the BEC output and C42 is on SYS_IN. [TI's TPS2116 guidance](https://www.ti.com/lit/ds/symlink/tps2116.pdf#page=16) allows more input bypass and recommends at least 0.1 uF on the output for linear soft start. C42, C50 and C58 total 16.9 uF nominal on SYS_IN. Check USB inrush and rail droop during handover with the intended receiver. R35/R36 set the nominal priority threshold to 4.30 V (about 3.90 to 4.72 V using the reference limits and 1% resistors, excluding hysteresis and leakage).
 - Verify effective capacitance under bias, temperature and tolerance. The [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf#page=3) needs over 0.47 uF effective at both pins. Check C58 at the highest SYS_IN voltage and C43 at 3.3 V. The [MIC5319](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/500mA-uCap-Ultra-Low-Dropout-Regulator-with-High-PSRR-DS20005876B.pdf#page=11) calls for at least 1 uF input and 2.2 uF output. C50 and C52 are each 10 uF nominal. C51 is the 100 nF reference bypass.
