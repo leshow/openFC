@@ -3247,7 +3247,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 113.03 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3257,18 +3257,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
-			(at 113.03 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 113.03 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3279,7 +3268,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "MPN" "0402WGF1001TCE"
+			(at 113.03 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 113.03 129.54 0)
 			(hide yes)
 			(show_name no)

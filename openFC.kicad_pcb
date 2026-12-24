@@ -1721,7 +1721,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1744,7 +1744,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1757,7 +1757,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1770,7 +1770,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "LCSC" "C11702"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3329,7 +3329,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, Chip, 1kR, M1005, 63mW, 1%"
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3352,7 +3352,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3365,7 +3365,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3378,7 +3378,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "LCSC" "C11702"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4211,7 +4211,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, Chip, 1kR, M1005, 63mW, 1%"
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4234,7 +4234,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4247,7 +4247,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4260,7 +4260,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "LCSC" "C11702"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8173,7 +8173,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, Chip, 1kR, M1005, 63mW, 1%"
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8196,7 +8196,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8209,7 +8209,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8222,7 +8222,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "LCSC" "C11702"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9249,7 +9249,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, 1k, 1%, M1005, 62.5mW"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9272,7 +9272,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9285,7 +9285,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9298,7 +9298,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935237"
+		(property "LCSC" "C11702"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13470,7 +13470,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, Chip, 33R, M1005, 63mW, 1%"
+		(property "Description" "Resistor, 33R, 1%, M1005, 62.5mW"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13493,7 +13493,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13506,7 +13506,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0733RL"
+		(property "MPN" "0402WGF330JTCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13519,7 +13519,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2935238"
+		(property "LCSC" "C25105"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

@@ -69,8 +69,8 @@ If a part is unavailable, these are optional cart substitutions. Use the same pa
 
 | References | BOM | Alternative | Specification |
 | --- | --- | --- | --- |
-| R22, R24, R26, R40, R42 | C2935237 | C11702 | 1 kOhm, 0402, 1% |
-| R23 | C2935238 | C25105 | 33 ohm, 0402, 1% |
+| R22, R24, R26, R40, R42 | [C11702](https://jlcpcb.com/partdetail/C11702) | C2935237 | 1 kOhm, 0402, 1% |
+| R23 | [C25105](https://jlcpcb.com/partdetail/25848-0402WGF330JTCE/C25105) | C2935238 | 33 ohm, 0402, 1% |
 | D2 | C125094 (green) | [C94869 (red)](https://jlcpcb.com/partdetail/LTST-C190KRKT/C94869) | Lite-On LTST-C190KRKT, 0603 |
 
 For the red LED, keep R40 at 1 kOhm and verify the cathode lands on pad 1 in the placement preview.
