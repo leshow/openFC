@@ -122,10 +122,8 @@ JLCPCB lists a 70 x 70 mm minimum for Standard assembly and requires rails and f
 
 ### Copy into PCB fabrication remarks
 
-Attach the [via fill map](openFC-via-fill.svg) as a reference image with the remarks. Keep it outside the Gerber ZIP. Recheck the map and counts against the drill export if the layout changes.
-
 ```text
-Epoxy-fill, planarize and copper-cap all 135 vias (0.30 mm drill) per board, including 9 under U21 pad 61. Leave other holes and slots open. Plate all six 1.50 mm castellations (TP1-TP6).
+Epoxy-fill and copper-cap all 0.30 mm vias.
 ```
 
 ### Copy into PCB assembly remarks
@@ -146,7 +144,7 @@ Top assembly only. Fit RP2354A at U21. Omit J1 and its paste. Orient L21 dot tow
 
 ### Before approving production
 
-1. Confirm the fill map covers all 126 routing vias and the nine thermal vias under U21. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
+1. Confirm all 126 routing vias and nine thermal vias under U21 will be filled and capped. The [via fill map](openFC-via-fill.svg) is an optional reference. Check that the capped vias in solder pads are flat. See [via covering](https://jlcpcb.com/help/article/pcb-via-covering) and [castellated holes](https://jlcpcb.com/help/article/what-is-castellated-holes).
 2. Each board should have twelve open 0.35 mm plated holes beside the castellations, four plated 0.60 mm J1 slots, three open 0.65 mm J24 holes and six castellations. The two 0.65 mm J1 locating holes and four 3.0 mm mounting holes must stay non-plated.
 3. Review stock, substitutions and the front placement using the [placement checks](#placement-checks). Confirm L21 is the marked Abracon AOTA-B201610S3R3-101-T and J1 faces out over the edge. With USB-C at the top, R42 should sit vertically below R43 with a straight 0.20 mm trace between them. Check the order's confirmation deadlines.
 
